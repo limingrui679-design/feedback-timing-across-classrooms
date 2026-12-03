@@ -1,0 +1,7 @@
+population,weighting,mean
+all,enrollment,-0.023729752847
+all,class,-0.053545051842
+all,site,-0.052267787101
+single_course,enrollment,-0.027485192095
+single_course,class,-0.060097423285
+single_course,site,-0.055243311792
