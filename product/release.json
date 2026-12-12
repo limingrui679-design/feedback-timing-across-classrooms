@@ -17,18 +17,19 @@
     "campus": 1
   },
   "assets": {
-    "app.js": "c543a61ac44f541c9481aa416eea7592220b63fba16357ddc453861f4a0ef0e1",
+    "app.js": "eb48d4362b7f159be387820cbac02b8ee33fd983b617cdcbc48fbefe3f5f315b",
     "cases-hashes.json": "8eaadf4a529a0b7e803b490aea96d3385075588d0bc7cc17d699c417cb31f30a",
     "cases.json": "dd422b8538a0a662004f9c3d3799753f431d2db02b5e723746d3f9ff14e99b31",
     "classrooms.json": "62a997c18b31e6c5a38c09815c237830ddaa40a161233fc74e90be1ea17b0fa3",
+    "comparison.js": "02380c465480a38d04abf2d152627c8ef85868614dcc6dad1a7acb0c65fd6eee",
     "config.js": "0542aca63e2b00a24ed3d5bc462c3b383970f27128b92b9d6caa6262074f5884",
-    "core.css": "828c333e2d488e6dc002e2f7f62d603e36646b8ff7a7b774b892c723f8307bda",
+    "core.css": "e62082a99193aca7d455d7ca390862babf07a26f52741f429ffd48a23b17b0ca",
     "engine.js": "4c6526ead58c891317ea7f04894bc30a586be6a1cecb07cfec7c9d570b570a53",
     "feedback-license.txt": "46375c97839283e98622ae37e43887490effa6dd5beeff64608e503e3d837f39",
     "feedback-source.json": "069eaa3061c33e864f1d035c138f10456c40bdf57bac3685a9105607c6c0dad0",
     "index.html": "24589b97064e7d18b418e3fb5da225a81bf2725fcd5badd9a0319c9240a9c08c",
     "reasoning-license.txt": "a94d6a5cd3bfc057fcbf1b93765dd89c5344ffa499c0eb56feac9262b8b29633",
-    "studio.js": "215c905eac80c985f674fdce78776cb5224d0b8bacee5c7ba13a276ede365f2c",
+    "studio.js": "a78db0d45a11decc0918e5f4dbe16c453957779912d39b74148e7975aa781928",
     "style.css": "bdd8203dc3b282a9fb2d8747c7a979447ebc9f048fc02dc86b83ad763e34ee1c"
   }
 }

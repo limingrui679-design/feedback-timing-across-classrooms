@@ -1,3 +1,4 @@
+import "./check-comparison.mjs";
 // Independently reconstruct the numerical answers and every reference split.
 import { readFileSync } from "node:fs";
 import { strict as assert } from "node:assert";

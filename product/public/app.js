@@ -232,10 +232,10 @@ function bands(s) {
       selrows
         .map(
           (x, i) =>
-            `<text x="3" y="${Y(i) + 4}">#${x.course}</text><line x1="${X(x.lower)}" x2="${X(x.upper)}" y1="${Y(i)}" y2="${Y(i)}" stroke="#aecbc5" stroke-width="14" stroke-linecap="round"/><circle cx="${X((x.lower + x.upper) / 2)}" cy="${Y(i)}" r="3" fill="white"/><circle cx="${X(x.observed)}" cy="${Y(i)}" r="7" fill="${x.covered ? "#0d615c" : "#b9482d"}"><title>Course ${x.course} · ${f(x.observed, 3)}</title></circle>`,
+            `<text x="3" y="${Y(i) + 4}">#${x.course}</text><line x1="${X(x.lower)}" x2="${X(x.upper)}" y1="${Y(i)}" y2="${Y(i)}" stroke="#aecbc5" stroke-width="14" stroke-linecap="round"/><circle cx="${X((x.lower + x.upper) / 2)}" cy="${Y(i)}" r="3" fill="white"/><circle cx="${X(x.observed)}" cy="${Y(i)}" r="7" stroke="${x.covered ? "none" : "#54231e"}" stroke-width="3" fill="${x.covered ? "#0d615c" : "#b9482d"}"><title>Course ${x.course} · ${f(x.observed, 3)}</title></circle>`,
         )
         .join(""),
-    "Course prediction bands with observed means. An orange dot is outside the interval.",
+    "Course prediction bands with observed means. An outlined orange dot is outside the interval.",
   );
   return {
     html:
