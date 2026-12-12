@@ -206,6 +206,51 @@ const spec = {
     },
   ],
 };
+const guide = {
+  label: "Check one class behind the headline",
+  actions: [
+    [0, 0, "Feb · BBB"],
+    [0, 4, "Oct · BBB"],
+    [0, 1, "Feb · DDD"],
+    [0, 8, "Oct · GGG"],
+  ],
+  data: [
+    [
+      { events: 506, test: 1218, gap_pp: 9.8317 },
+      { events: 466, test: 911, gap_pp: 3.8423 },
+      { events: 570, test: 1182, gap_pp: -0.1463 },
+      { events: 83, test: 317, gap_pp: 1.4029 },
+      { events: 597, test: 1691, gap_pp: 6.6139 },
+      { events: 514, test: 1204, gap_pp: 3.4597 },
+      { events: 236, test: 786, gap_pp: 2.7126 },
+      { events: 609, test: 1615, gap_pp: 4.2794 },
+      { events: 272, test: 712, gap_pp: -2.6395 },
+    ],
+    [
+      { events: 506, test: 1218, gap_pp: 9.5013 },
+      { events: 466, test: 911, gap_pp: 4.3722 },
+      { events: 570, test: 1182, gap_pp: -0.0592 },
+      { events: 83, test: 317, gap_pp: -0.0646 },
+      { events: 597, test: 1691, gap_pp: 6.466 },
+      { events: 514, test: 1204, gap_pp: 3.9064 },
+      { events: 236, test: 786, gap_pp: 2.2446 },
+      { events: 609, test: 1615, gap_pp: 4.6999 },
+      { events: 272, test: 712, gap_pp: -3.5615 },
+    ],
+    [
+      { events: 506, test: 1218, gap_pp: 10.7943 },
+      { events: 466, test: 911, gap_pp: 2.3841 },
+      { events: 570, test: 1182, gap_pp: -0.3757 },
+      { events: 83, test: 317, gap_pp: 4.3875 },
+      { events: 597, test: 1691, gap_pp: 7.0924 },
+      { events: 514, test: 1204, gap_pp: 2.2051 },
+      { events: 236, test: 786, gap_pp: 3.9856 },
+      { events: 609, test: 1615, gap_pp: 3.2016 },
+      { events: 272, test: 712, gap_pp: -0.2263 },
+    ],
+  ],
+  groups: [],
+};
 const host = document.querySelector("#follow-up");
 const enc = (s) =>
   String(s).replace(
@@ -319,14 +364,29 @@ function mount(origin, idx = 0, ref = 0) {
   document.body.append(d);
   const options = (labels) =>
     labels.map((v, i) => `<option value="${i}">${enc(v)}</option>`).join("");
+  const viewOptions = guide.groups.length
+    ? guide.groups
+        .map(
+          ([label, from, to]) =>
+            `<optgroup label="${enc(label)}">${spec.views
+              .slice(from, to)
+              .map((v, n) => `<option value="${n + from}">${enc(v.name)}</option>`)
+              .join("")}</optgroup>`,
+        )
+        .join("")
+    : options(spec.views.map((v) => v.name));
   d.innerHTML = `<div class="rp-head"><span>${enc(spec.tag)}</span><button type="button" data-rp="close" autofocus>Close <span aria-hidden="true">×</span></button></div>
  <div class="rp-body">
  <h2 id="replica-title">${enc(spec.title)}</h2><p class="rp-find">${enc(spec.answer)}</p>
+ <div class="rp-jumps" role="group" aria-label="${enc(guide.label)}">
+ <strong>${enc(guide.label)}</strong>
+ ${guide.actions.map(([, , name], i) => `<button type="button" data-jump="${i}">${enc(name)}</button>`).join("")}</div>
  <div class="rp-tools">
- <label ${spec.views.length < 2 ? "hidden" : ""}>${enc(spec.filter)}<select data-rp="slice">${options(spec.views.map((v) => v.name))}</select></label>
+ <label ${spec.views.length < 2 ? "hidden" : ""}>${enc(spec.filter)}<select data-rp="slice">${viewOptions}</select></label>
  <label>Compare against<select data-rp="ref"></select></label>
  <button data-rp="reset" type="button">Reset comparison</button>
  </div>
+ <div class="rp-cue" role="status" aria-atomic="true"><strong></strong><span></span></div>
  <div class="rp-results">
  <section aria-labelledby="rp-caption"><h3 id="rp-caption">${enc(spec.metric)}</h3>
  <p class="rp-key"></p>
@@ -352,6 +412,33 @@ function mount(origin, idx = 0, ref = 0) {
   const draw = () => {
     if (plot.clientWidth > 0) plot.innerHTML = chart(rows, ref, plot.clientWidth, false, cur.name);
   };
+  const fmt = (x, n) => (x > 0 ? "+" : "") + num(x, n);
+  function describePair() {
+    const z = guide.data[idx][ref],
+      rate = (z.events / z.test) * 100,
+      estimate = rate + z.gap_pp;
+    return [
+      rows[ref][0] + " · observed vs forecast",
+      num(z.events, 0) +
+        " of " +
+        num(z.test, 0) +
+        " learners withdrew or failed (" +
+        num(rate, 1) +
+        "%). The model forecast " +
+        num(estimate, 1) +
+        "%, a gap of " +
+        fmt(z.gap_pp, 1) +
+        " pp. The loss chart scores individual forecasts. This study uses Open University records, separate from the Berkeley exercise.",
+    ];
+  }
+  const jumps = [...d.querySelectorAll("[data-jump]")];
+  jumps.forEach(
+    (b, i) =>
+      (b.onclick = () => {
+        const [slice, base] = guide.actions[i];
+        update(slice, base);
+      }),
+  );
   function update(index, choice) {
     idx = index;
     cur = spec.views[idx];
@@ -371,6 +458,13 @@ function mount(origin, idx = 0, ref = 0) {
     pick.innerHTML = options(rows.map((r) => r[0]));
     pick.value = String(ref);
     const [label, base] = rows[ref];
+    const [headline, reading] = describePair();
+    dom(d, ".rp-cue strong").textContent = headline;
+    dom(d, ".rp-cue span").textContent = reading;
+    jumps.forEach((b, i) => {
+      const [slice, base] = guide.actions[i];
+      b.setAttribute("aria-pressed", String(idx === slice && ref === base));
+    });
     el("base").textContent = label;
     el("list").innerHTML = rows
       .map(
@@ -414,7 +508,7 @@ function mount(origin, idx = 0, ref = 0) {
         ci?.[1],
         rows[ref][0],
         +(v - rows[ref][1]).toFixed(9),
-        spec.unit === "%" ? "pp" : spec.unit,
+        unit === "%" ? "pp" : unit.trim(),
         detail,
         spec.sourceUrl,
       ]),
