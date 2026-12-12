@@ -17,7 +17,7 @@
     "campus": 1
   },
   "assets": {
-    "app.js": "eb48d4362b7f159be387820cbac02b8ee33fd983b617cdcbc48fbefe3f5f315b",
+    "app.js": "a7bc78cc7e4eb7801364ebb14ad097c9e2d243e6aaf5bc687ebe4a98fd1c6bc9",
     "cases-hashes.json": "8eaadf4a529a0b7e803b490aea96d3385075588d0bc7cc17d699c417cb31f30a",
     "cases.json": "dd422b8538a0a662004f9c3d3799753f431d2db02b5e723746d3f9ff14e99b31",
     "classrooms.json": "62a997c18b31e6c5a38c09815c237830ddaa40a161233fc74e90be1ea17b0fa3",
@@ -28,12 +28,14 @@
     "evidence.json": "bc123c0d9ddba021b93a459c867544f6b25522522e6d83f681907426bb4b928a",
     "feedback-license.txt": "46375c97839283e98622ae37e43887490effa6dd5beeff64608e503e3d837f39",
     "feedback-source.json": "069eaa3061c33e864f1d035c138f10456c40bdf57bac3685a9105607c6c0dad0",
-    "index.html": "fdda1a3315515097c20ff784918bfdd53c30ab63df1e290aa576436fb51bc10b",
+    "index.html": "843a24e012ac063931ecd916e5ee8e757b6a2e6b79610622ab99317fb360a90f",
     "og.png": "482eb0d529d93cb8d79d39138dec35f98b31e369914c638cff2392a13bee615d",
     "reasoning-license.txt": "a94d6a5cd3bfc057fcbf1b93765dd89c5344ffa499c0eb56feac9262b8b29633",
-    "studio.js": "39f7bc9c5718b32c23d2f2260ef5c4e43447181059975ba8c4bad2c135f8a431",
-    "study.css": "1bfdae5df2b5cfe7ca841aba260d8f847e0aab1e14857f7efbc59f738b61918b",
-    "study.js": "0518023494914479c9385ce5af91d7450e55868f1b1c5fd17fb62ea51f951f0f",
+    "replication.js": "0e89f769bad810f13745995d3777b015aaa513e4fc2207238fb10622ff5fb69d",
+    "replication.json": "26b71b7b7217256934240fff1d61d5edeb19d9b4914aad97461221542a1c7785",
+    "studio.js": "2aa5d6ec45fab1c4e6da4d350c919f986cdf7e35fc8c507406c092d22a7e7570",
+    "study.css": "8fdce6c2d95afb5e70a6d9d89b5a36d263882181ea3dc17b8993b3288bdd79c9",
+    "study.js": "ed5dd90a5665a031e1c2516d57a02ba38f29d4aadcacec3edae09707e9f562a3",
     "style.css": "bdd8203dc3b282a9fb2d8747c7a979447ebc9f048fc02dc86b83ad763e34ee1c"
   }
 }

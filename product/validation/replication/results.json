@@ -1,0 +1,698 @@
+{
+  "title": "Does knowing the course improve a four-week forecast?",
+  "answer": "For 9,636 learners, course context lowered prediction error in 9 of 9 matched classes. Yet February’s BBB forecast still overestimated the risk of failure or withdrawal by 9.8 percentage points.",
+  "metric": "Brier loss saved × 1,000 · higher is better",
+  "digits": 2,
+  "unit": "",
+  "rows": [
+    [
+      "Feb · BBB",
+      16.71549,
+      "1,218 learners · forecast gap +9.8 pp · 95% CI 13.0 to 20.5"
+    ],
+    [
+      "Feb · DDD",
+      0.31059,
+      "911 learners · forecast gap +3.8 pp · 95% CI -4.4 to 5.0"
+    ],
+    [
+      "Feb · FFF",
+      0.90805,
+      "1,182 learners · forecast gap -0.1 pp · 95% CI -0.2 to 2.0"
+    ],
+    [
+      "Oct · AAA",
+      4.09926,
+      "317 learners · forecast gap +1.4 pp · 95% CI -6.5 to 14.7"
+    ],
+    [
+      "Oct · BBB",
+      9.18504,
+      "1,691 learners · forecast gap +6.6 pp · 95% CI 7.0 to 11.4"
+    ],
+    [
+      "Oct · DDD",
+      3.86726,
+      "1,204 learners · forecast gap +3.5 pp · 95% CI -1.7 to 9.4"
+    ],
+    [
+      "Oct · EEE",
+      11.89547,
+      "786 learners · forecast gap +2.7 pp · 95% CI 7.4 to 16.4"
+    ],
+    [
+      "Oct · FFF",
+      3.91831,
+      "1,615 learners · forecast gap +4.3 pp · 95% CI -0.4 to 8.2"
+    ],
+    [
+      "Oct · GGG",
+      13.98318,
+      "712 learners · forecast gap -2.6 pp · 95% CI 2.7 to 25.3"
+    ]
+  ],
+  "method": "Use activity through day 27 to forecast withdrawal or failure. Fit on 2013 and test on different learners in the same 2014 intake. Course estimates borrow 25 observations from the pooled activity band. A positive forecast gap means overprediction. Intervals cover the paired change in loss, conditional on each fitted model.",
+  "boundary": "The records describe Open University cohorts. A better forecast does not measure the impact of tutoring or the exercises on this site.",
+  "source": "Open University Learning Analytics Dataset · UCI (CC BY 4.0)",
+  "sourceUrl": "https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset",
+  "details": {
+    "sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4",
+    "flow": {
+      "left_by_27": 5002,
+      "registered_late_or_unknown": 63,
+      "repeat": 2693,
+      "unique_students": 24835,
+      "interactions_scanned": 10655280
+    },
+    "intakes": {
+      "Feb": {
+        "25": {
+          "train": 4121,
+          "test": 5546,
+          "matched": 3311,
+          "gain": 6.55866,
+          "interval": [
+            4.628,
+            8.489
+          ],
+          "equal_course": 5.97804,
+          "by_course": {
+            "BBB": {
+              "train": 1529,
+              "test": 1218,
+              "events": 506,
+              "fallback": 0,
+              "pooled": 0.24931411,
+              "context": 0.23259862,
+              "gap_pp": 9.8317,
+              "gain": 16.71549,
+              "interval": [
+                12.97,
+                20.461
+              ]
+            },
+            "CCC": {
+              "train": 0,
+              "test": 1066,
+              "events": 586,
+              "fallback": 1066,
+              "pooled": 0.22531159,
+              "context": 0.22531159,
+              "gap_pp": -1.7571,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "DDD": {
+              "train": 1139,
+              "test": 911,
+              "events": 466,
+              "fallback": 0,
+              "pooled": 0.2224795,
+              "context": 0.22216891,
+              "gap_pp": 3.8423,
+              "gain": 0.31059,
+              "interval": [
+                -4.378,
+                4.999
+              ]
+            },
+            "EEE": {
+              "train": 0,
+              "test": 373,
+              "events": 124,
+              "fallback": 373,
+              "pooled": 0.22258852,
+              "context": 0.22258852,
+              "gap_pp": 17.7167,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "FFF": {
+              "train": 1453,
+              "test": 1182,
+              "events": 570,
+              "fallback": 0,
+              "pooled": 0.21686526,
+              "context": 0.21595721,
+              "gap_pp": -0.1463,
+              "gain": 0.90805,
+              "interval": [
+                -0.227,
+                2.043
+              ]
+            },
+            "GGG": {
+              "train": 0,
+              "test": 796,
+              "events": 319,
+              "fallback": 796,
+              "pooled": 0.29667578,
+              "context": 0.29667578,
+              "gap_pp": 27.2364,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "5": {
+          "train": 4121,
+          "test": 5546,
+          "matched": 3311,
+          "gain": 6.60518,
+          "interval": [
+            4.561,
+            8.65
+          ],
+          "equal_course": 5.98748,
+          "by_course": {
+            "BBB": {
+              "train": 1529,
+              "test": 1218,
+              "events": 506,
+              "fallback": 0,
+              "pooled": 0.24931411,
+              "context": 0.23219807,
+              "gap_pp": 9.5013,
+              "gain": 17.11605,
+              "interval": [
+                13.179,
+                21.053
+              ]
+            },
+            "CCC": {
+              "train": 0,
+              "test": 1066,
+              "events": 586,
+              "fallback": 1066,
+              "pooled": 0.22531159,
+              "context": 0.22531159,
+              "gap_pp": -1.7571,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "DDD": {
+              "train": 1139,
+              "test": 911,
+              "events": 466,
+              "fallback": 0,
+              "pooled": 0.2224795,
+              "context": 0.22256067,
+              "gap_pp": 4.3722,
+              "gain": -0.08117,
+              "interval": [
+                -5.085,
+                4.923
+              ]
+            },
+            "EEE": {
+              "train": 0,
+              "test": 373,
+              "events": 124,
+              "fallback": 373,
+              "pooled": 0.22258852,
+              "context": 0.22258852,
+              "gap_pp": 17.7167,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "FFF": {
+              "train": 1453,
+              "test": 1182,
+              "events": 570,
+              "fallback": 0,
+              "pooled": 0.21686526,
+              "context": 0.2159377,
+              "gap_pp": -0.0592,
+              "gain": 0.92755,
+              "interval": [
+                -0.283,
+                2.138
+              ]
+            },
+            "GGG": {
+              "train": 0,
+              "test": 796,
+              "events": 319,
+              "fallback": 796,
+              "pooled": 0.29667578,
+              "context": 0.29667578,
+              "gap_pp": 27.2364,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "100": {
+          "train": 4121,
+          "test": 5546,
+          "matched": 3311,
+          "gain": 6.20485,
+          "interval": [
+            4.597,
+            7.813
+          ],
+          "equal_course": 5.72318,
+          "by_course": {
+            "BBB": {
+              "train": 1529,
+              "test": 1218,
+              "events": 506,
+              "fallback": 0,
+              "pooled": 0.24931411,
+              "context": 0.2340608,
+              "gap_pp": 10.7943,
+              "gain": 15.25332,
+              "interval": [
+                12.06,
+                18.446
+              ]
+            },
+            "CCC": {
+              "train": 0,
+              "test": 1066,
+              "events": 586,
+              "fallback": 1066,
+              "pooled": 0.22531159,
+              "context": 0.22531159,
+              "gap_pp": -1.7571,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "DDD": {
+              "train": 1139,
+              "test": 911,
+              "events": 466,
+              "fallback": 0,
+              "pooled": 0.2224795,
+              "context": 0.22137519,
+              "gap_pp": 2.3841,
+              "gain": 1.10431,
+              "interval": [
+                -2.702,
+                4.91
+              ]
+            },
+            "EEE": {
+              "train": 0,
+              "test": 373,
+              "events": 124,
+              "fallback": 373,
+              "pooled": 0.22258852,
+              "context": 0.22258852,
+              "gap_pp": 17.7167,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "FFF": {
+              "train": 1453,
+              "test": 1182,
+              "events": 570,
+              "fallback": 0,
+              "pooled": 0.21686526,
+              "context": 0.21605334,
+              "gap_pp": -0.3757,
+              "gain": 0.81192,
+              "interval": [
+                -0.112,
+                1.736
+              ]
+            },
+            "GGG": {
+              "train": 0,
+              "test": 796,
+              "events": 319,
+              "fallback": 796,
+              "pooled": 0.29667578,
+              "context": 0.29667578,
+              "gap_pp": 27.2364,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "Oct": {
+        "25": {
+          "train": 7564,
+          "test": 7604,
+          "matched": 6325,
+          "gain": 7.45004,
+          "interval": [
+            5.243,
+            9.657
+          ],
+          "equal_course": 7.82475,
+          "by_course": {
+            "AAA": {
+              "train": 369,
+              "test": 317,
+              "events": 83,
+              "fallback": 0,
+              "pooled": 0.19439824,
+              "context": 0.19029897,
+              "gap_pp": 1.4029,
+              "gain": 4.09926,
+              "interval": [
+                -6.506,
+                14.705
+              ]
+            },
+            "BBB": {
+              "train": 1805,
+              "test": 1691,
+              "events": 597,
+              "fallback": 0,
+              "pooled": 0.23033242,
+              "context": 0.22114738,
+              "gap_pp": 6.6139,
+              "gain": 9.18504,
+              "interval": [
+                6.976,
+                11.394
+              ]
+            },
+            "CCC": {
+              "train": 0,
+              "test": 1279,
+              "events": 606,
+              "fallback": 1279,
+              "pooled": 0.23181147,
+              "context": 0.23181147,
+              "gap_pp": -6.106,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "DDD": {
+              "train": 1598,
+              "test": 1204,
+              "events": 514,
+              "fallback": 0,
+              "pooled": 0.22352766,
+              "context": 0.2196604,
+              "gap_pp": 3.4597,
+              "gain": 3.86726,
+              "interval": [
+                -1.693,
+                9.428
+              ]
+            },
+            "EEE": {
+              "train": 921,
+              "test": 786,
+              "events": 236,
+              "fallback": 0,
+              "pooled": 0.18957585,
+              "context": 0.17768037,
+              "gap_pp": 2.7126,
+              "gain": 11.89547,
+              "interval": [
+                7.434,
+                16.357
+              ]
+            },
+            "FFF": {
+              "train": 1948,
+              "test": 1615,
+              "events": 609,
+              "fallback": 0,
+              "pooled": 0.20410436,
+              "context": 0.20018605,
+              "gap_pp": 4.2794,
+              "gain": 3.91831,
+              "interval": [
+                -0.352,
+                8.189
+              ]
+            },
+            "GGG": {
+              "train": 923,
+              "test": 712,
+              "events": 272,
+              "fallback": 0,
+              "pooled": 0.23552295,
+              "context": 0.22153978,
+              "gap_pp": -2.6395,
+              "gain": 13.98318,
+              "interval": [
+                2.671,
+                25.295
+              ]
+            }
+          }
+        },
+        "5": {
+          "train": 7564,
+          "test": 7604,
+          "matched": 6325,
+          "gain": 7.35177,
+          "interval": [
+            5.024,
+            9.68
+          ],
+          "equal_course": 7.55306,
+          "by_course": {
+            "AAA": {
+              "train": 369,
+              "test": 317,
+              "events": 83,
+              "fallback": 0,
+              "pooled": 0.19439824,
+              "context": 0.19148197,
+              "gap_pp": -0.0646,
+              "gain": 2.91627,
+              "interval": [
+                -9.379,
+                15.212
+              ]
+            },
+            "BBB": {
+              "train": 1805,
+              "test": 1691,
+              "events": 597,
+              "fallback": 0,
+              "pooled": 0.23033242,
+              "context": 0.22094124,
+              "gap_pp": 6.466,
+              "gain": 9.39118,
+              "interval": [
+                7.109,
+                11.674
+              ]
+            },
+            "CCC": {
+              "train": 0,
+              "test": 1279,
+              "events": 606,
+              "fallback": 1279,
+              "pooled": 0.23181147,
+              "context": 0.23181147,
+              "gap_pp": -6.106,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "DDD": {
+              "train": 1598,
+              "test": 1204,
+              "events": 514,
+              "fallback": 0,
+              "pooled": 0.22352766,
+              "context": 0.21991566,
+              "gap_pp": 3.9064,
+              "gain": 3.612,
+              "interval": [
+                -2.194,
+                9.418
+              ]
+            },
+            "EEE": {
+              "train": 921,
+              "test": 786,
+              "events": 236,
+              "fallback": 0,
+              "pooled": 0.18957585,
+              "context": 0.17715648,
+              "gap_pp": 2.2446,
+              "gain": 12.41937,
+              "interval": [
+                7.577,
+                17.262
+              ]
+            },
+            "FFF": {
+              "train": 1948,
+              "test": 1615,
+              "events": 609,
+              "fallback": 0,
+              "pooled": 0.20410436,
+              "context": 0.20023381,
+              "gap_pp": 4.6999,
+              "gain": 3.87055,
+              "interval": [
+                -0.583,
+                8.324
+              ]
+            },
+            "GGG": {
+              "train": 923,
+              "test": 712,
+              "events": 272,
+              "fallback": 0,
+              "pooled": 0.23552295,
+              "context": 0.22241399,
+              "gap_pp": -3.5615,
+              "gain": 13.10896,
+              "interval": [
+                1.221,
+                24.997
+              ]
+            }
+          }
+        },
+        "100": {
+          "train": 7564,
+          "test": 7604,
+          "matched": 6325,
+          "gain": 7.31052,
+          "interval": [
+            5.426,
+            9.195
+          ],
+          "equal_course": 7.82053,
+          "by_course": {
+            "AAA": {
+              "train": 369,
+              "test": 317,
+              "events": 83,
+              "fallback": 0,
+              "pooled": 0.19439824,
+              "context": 0.18939334,
+              "gap_pp": 4.3875,
+              "gain": 5.0049,
+              "interval": [
+                -2.016,
+                12.026
+              ]
+            },
+            "BBB": {
+              "train": 1805,
+              "test": 1691,
+              "events": 597,
+              "fallback": 0,
+              "pooled": 0.23033242,
+              "context": 0.22185457,
+              "gap_pp": 7.0924,
+              "gain": 8.47784,
+              "interval": [
+                6.501,
+                10.455
+              ]
+            },
+            "CCC": {
+              "train": 0,
+              "test": 1279,
+              "events": 606,
+              "fallback": 1279,
+              "pooled": 0.23181147,
+              "context": 0.23181147,
+              "gap_pp": -6.106,
+              "gain": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "DDD": {
+              "train": 1598,
+              "test": 1204,
+              "events": 514,
+              "fallback": 0,
+              "pooled": 0.22352766,
+              "context": 0.21903406,
+              "gap_pp": 2.2051,
+              "gain": 4.49361,
+              "interval": [
+                -0.326,
+                9.313
+              ]
+            },
+            "EEE": {
+              "train": 921,
+              "test": 786,
+              "events": 236,
+              "fallback": 0,
+              "pooled": 0.18957585,
+              "context": 0.17941827,
+              "gap_pp": 3.9856,
+              "gain": 10.15757,
+              "interval": [
+                6.626,
+                13.689
+              ]
+            },
+            "FFF": {
+              "train": 1948,
+              "test": 1615,
+              "events": 609,
+              "fallback": 0,
+              "pooled": 0.20410436,
+              "context": 0.20017928,
+              "gap_pp": 3.2016,
+              "gain": 3.92508,
+              "interval": [
+                0.214,
+                7.636
+              ]
+            },
+            "GGG": {
+              "train": 923,
+              "test": 712,
+              "events": 272,
+              "fallback": 0,
+              "pooled": 0.23552295,
+              "context": 0.22065875,
+              "gap_pp": -0.2263,
+              "gain": 14.8642,
+              "interval": [
+                5.069,
+                24.659
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

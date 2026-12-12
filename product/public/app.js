@@ -347,7 +347,26 @@ function guide(s) {
     report: { range, lo, hi },
   };
 }
+// Validate the complete public scenario before restoring a link.
+function canRestore(s, int, object) {
+  return (
+    s.stage === 0 &&
+    s.first === null &&
+    Array.isArray(s.answers) &&
+    !s.answers.length &&
+    Array.isArray(s.revisions) &&
+    !s.revisions.length &&
+    int(s.mix, 0, 100) &&
+    [0, 1].includes(s.case) &&
+    int(s.site, 1, 15) &&
+    [50, 75, 80].includes(s.target) &&
+    ["Course", "Campus"].includes(s.unit) &&
+    ["Constant width", "Enrollment-scaled"].includes(s.scale) &&
+    int(s.tolerance, 0, 50)
+  );
+}
 start({
+  canRestore,
   brand: "Business Reasoning",
   icon: svg(
     34,

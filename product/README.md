@@ -92,3 +92,13 @@ Save a baseline in the relevant view, change one input and open **Compare**. Eac
 Failure or withdrawal fell by 4.78 percentage points across six modules. Once we hold the module mix fixed, the fall is still 4.56 points. Most of the difference is inside the modules.
 
 [Open the comparison](https://business-reasoning.limingrui2.chatgpt.site/?study=course-mix) · [Data and method](validation/README.md) · [Recomputed results](validation/results.json)
+
+## Does knowing the course improve a four-week forecast?
+
+For 9,636 learners, course context lowered prediction error in 9 of 9 matched classes. Yet February’s BBB forecast still overestimated the risk of failure or withdrawal by 9.8 percentage points.
+
+Use activity through day 27 to forecast withdrawal or failure. Fit on 2013 and test on different learners in the same 2014 intake. Course estimates borrow 25 observations from the pooled activity band. A positive forecast gap means overprediction. Intervals cover the paired change in loss, conditional on each fitted model.
+
+The records describe Open University cohorts. A better forecast does not measure the impact of tutoring or the exercises on this site.
+
+[Compare the results](https://business-reasoning.limingrui2.chatgpt.site/?replica=0.0) · [Reproduce the check](validation/replication/README.md) · [Aggregate results](validation/replication/results.json)
