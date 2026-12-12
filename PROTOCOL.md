@@ -17,3 +17,11 @@ Use the two files in the *Data* folder of the ManyClasses 1 project on OSF, as i
 ## Verification
 
 Publish anonymous class aggregates and checksums. Keep the raw student records outside Git. Validate row counts and one-to-one class/institution mapping from the original files, test that changing a held-out site's outcomes cannot change its prediction or selected tuning parameter, and reproduce the reported results from a clean checkout.
+
+## Simultaneous prediction on a new campus
+
+Predict the observed mean contrast for each course of a held-out campus. A campus is covered when **every** observed course contrast lies inside its forecast band. This target gives the instructor responsible for multiple courses a different question from marginal coverage of a single course.
+
+Freeze the partition before computing intervals. Sort the 15 distinct campus IDs by SHA-256 of `manyclasses-bands/{seed}/{site}` (UTF-8). The primary seed is 0. Across five rotations, the next three campuses are tested, the following seven calibrate and the other five train. Rotate three slots after each fold. The center is the mean of course means in training. The course-level baseline takes one absolute forecast error per calibration course. The grouped method takes the largest absolute error at each calibration campus. Use sorted error rank ceiling((m+1) × target) for m calibration scores. For a rank above m the finite-sample rule gives infinite width. The available finite targets of interest are 50%, 75% (primary) and 80%.
+
+Report observed courses covered, campuses completely covered, and average width with equal weight per campus. Evaluate both published populations. Repeat the primary comparison under seeds 1 through 30 to describe split sensitivity. Each seed reuses the same 15 campuses. A formal simultaneous-coverage interpretation requires exchangeable campuses including their course counts. These courses belong to five university systems. The reported fractions describe held-out predictions on this study. The method draws on [split conformal prediction](https://arxiv.org/abs/2107.07511) and the [MAPIE project's treatment of interval calibration](https://github.com/scikit-learn-contrib/MAPIE).
