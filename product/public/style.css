@@ -1,0 +1,155 @@
+:root {
+  --head: #fffcf6;
+  --accent: #155f5c;
+  --ink: #252923;
+  --bg: #f8f4ec;
+  --muted: #646456;
+  --line: #dcd5c8;
+  --pale: #e7f2eb;
+  --radius: 16px;
+  --paper: #fffdf8;
+  --max: 1170px;
+  --display: Georgia, serif;
+  --shadow: 0 5px 15px #341e1704;
+}
+.intro h1,
+h2 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+.intro h1 {
+  font-size: clamp(2.2rem, 4.6vw, 3.65rem);
+}
+.intro .eyebrow {
+  color: #9e4022;
+}
+.intro p {
+  max-width: 78ch;
+}
+.lesson {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 1.6rem;
+  align-items: start;
+  margin: 1.3rem 0;
+}
+.paper,
+.sheet {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: clamp(1.1rem, 2.2vw, 2rem);
+  border-radius: var(--radius);
+  min-width: 0;
+}
+.paper {
+  border-top: 5px solid #236b61;
+}
+.sheet {
+  background: #ffebdd;
+  border-color: #f1d5bf;
+}
+.sheet .primary {
+  background: #a13f24;
+  border-color: #a13f24;
+}
+.sheet .eyebrow {
+  color: #933719;
+}
+.sheet label {
+  color: #423932;
+}
+.sheet textarea {
+  resize: vertical;
+  font: inherit;
+}
+.sheet button[type="submit"] {
+  padding: 0.88rem;
+}
+.sheet p,
+.paper p {
+  font-size: 1.03rem;
+  line-height: 1.65;
+}
+.written {
+  border-left: 3px solid #b54a29;
+  padding-left: 1em;
+  margin: 0.5rem auto;
+  white-space: pre-wrap;
+}
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+.sites {
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  gap: 0.4rem;
+}
+.sites button {
+  padding: 0.5rem 0.1rem;
+  background: #e2f1ea;
+}
+.sites button.miss {
+  background: #fedacc;
+}
+.sites button span {
+  font-size: 0.84rem;
+  display: block;
+  margin-top: 0.1rem;
+  font-weight: 480;
+}
+.sites button.chosen {
+  background: var(--accent);
+}
+.stack h2,
+.stack h3,
+.stack p {
+  margin: 0;
+}
+.stack h3 {
+  font-size: 1.11rem;
+}
+.stack h2 {
+  font-size: clamp(1.5rem, 2.3vw, 2rem);
+  line-height: 1.22;
+}
+.lesson .bar {
+  grid-template-columns: 90px 1fr auto;
+}
+.lesson select {
+  width: 100%;
+}
+.lesson td {
+  white-space: normal;
+}
+.lesson .chart text {
+  font-size: 16px;
+}
+.paper .bar {
+  margin: 0.7rem 0;
+}
+@media (max-width: 975px) {
+  .sites {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .lesson {
+    grid-template-columns: 1fr;
+  }
+  .lesson .bar {
+    grid-template-columns: 68px 1fr auto;
+  }
+  .paper,
+  .sheet {
+    padding: 1.15rem;
+  }
+  .options {
+    align-items: start;
+  }
+  .intro h1 {
+    line-height: 1.08;
+  }
+}

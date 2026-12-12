@@ -1,0 +1,80 @@
+# Feedback timing across classrooms · Interactive edition
+
+[Learn](https://business-reasoning.limingrui2.chatgpt.site/#lesson)  ·  [Teach](https://business-reasoning.limingrui2.chatgpt.site/#guide)  ·  [Feedback study](https://business-reasoning.limingrui2.chatgpt.site/#campus)
+
+Change the unit of calibration from a course to a campus. Track both interval width and coverage across institutions.
+
+[![Feedback study · desktop screenshot](screens/desktop.png)](https://business-reasoning.limingrui2.chatgpt.site/#campus)
+
+## Try it
+
+At the 75% target and constant width, course calibration covers 28 of 38 courses and every course at 9 of 15 campuses in the displayed split. Campus calibration covers all courses at 10 campuses. Turn on enrollment scaling and inspect which campuses bring the total to 12.
+
+The learning exercise keeps responses on the visitor’s device. Its self-checks report practice scores. The classroom study uses a separate published dataset with 2,081 observations. No learner outcomes are inferred from site traffic.
+
+<details>
+<summary>Mobile view</summary>
+
+<a href="https://business-reasoning.limingrui2.chatgpt.site/#campus"><img src="screens/mobile.png" alt="Feedback study on a phone" width="315"></a>
+
+</details>
+
+## Architecture
+
+```mermaid
+flowchart TD
+  A["38 courses at 15 campuses"] --> B["Select calibration unit and scale"]
+  B --> C["Check interval coverage and width"]
+  C --> D["Inspect course and campus errors"]
+  D --> E["Save locally, compare runs or export JSON"]
+```
+
+| Component | Responsibility |
+| --- | --- |
+| [Release manifest](release.json) | Maps each experiment to its research revision and records SHA-256 for every publicly served file. |
+| [Engine](public/engine.js) | Runs the calculations used in the experiment. |
+| [Screen logic](public/app.js) | Maps input and scenario selections to the results shown on screen. |
+| [Browser controls](public/studio.js) | Handles navigation, reset, local run history, comparisons, source links and export. |
+| [Interaction tests](exercise.cjs) | Exercises this product’s controls and checks exported values. |
+
+Open the [entry view](https://business-reasoning.limingrui2.chatgpt.site/#campus) and change one setting. Use **Save** to keep a run in this browser, then **Compare** to inspect a second configuration. **Export report** downloads settings, results and research revisions. The header’s **GitHub** link follows the active experiment.
+
+The airline lesson and the feedback study run in separate views. No practice response enters the classroom dataset. The [companion repository](https://github.com/limingrui679-design/business-reasoning-studio/tree/main/product) carries the same runnable files. Its [direct link](https://business-reasoning.limingrui2.chatgpt.site/#lesson) opens the other experiment. Compare `release.json` across both repositories when updating this site.
+
+## Verification
+
+Independently recalculate crude and standardized rates, reverse the order of both groups and test scoring tolerance. Verify 456 classroom intervals across 12 settings, with 132 distinct partition summaries.
+
+[Algorithm checks](test.mjs) · [Browser checks](browser.cjs) · [GitHub Actions](https://github.com/limingrui679-design/feedback-timing-across-classrooms/actions/workflows/product.yml)
+
+From the repository root, start the app with the Python standard library. Serve the public directory only.
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1 --directory product/public
+```
+
+Open [the local experiment](http://127.0.0.1:8080/#campus). The static site runs without an application server. For verification use Node.js 22 or later and Chrome in a separate terminal.
+
+```sh
+cd product
+npm test
+npm ci --ignore-scripts --no-audit --no-fund
+npm run test:browser
+```
+
+`npm test` works offline with the checked-in references. Browser tests launch a temporary loopback server, check five widths from 320 to 1,440 pixels and open each tab in a fresh 414-pixel context. They exercise exports, saved runs and repository links. The [workflow](../.github/workflows/product.yml) runs on pull requests and pushes to `main`. Run `npm run verify:live` after deployment to repeat the browser checks and compare every published file with this snapshot.
+
+## Rebuild the research inputs
+
+The full release is already in [public/](public/). To regenerate research data, run `python3 restore.py` from this directory in a clean working copy. It checks out the revisions below into the ignored `.inputs/` directory, using the local Git object store when possible. Additional repositories or missing revisions require access to GitHub.
+
+- [business-reasoning-studio at `840e222d`](https://github.com/limingrui679-design/business-reasoning-studio/tree/840e222df2f6bae42c9a051a7afd34975376321d)
+- [feedback-timing-across-classrooms at `3e52be18`](https://github.com/limingrui679-design/feedback-timing-across-classrooms/tree/3e52be1862224181dd1e5498886f8f9c8315565b)
+
+Run `python3 -B build.py` with Python 3.11+. It checks original counts, the classroom intervals and 190 course-level prediction errors before writing the teaching data.
+
+Review any regenerated data and reference changes before running `npm run record`. Rerun both local checks before publishing the contents of `public/`. The checksum file identifies the release under test. Updating it does not publish a site.
+
+## Data credits
+
+The [lesson sources](public/cases.json) cover Berkeley admissions and airline comparisons. [Classroom source metadata](public/feedback-source.json) describes the separate feedback study. Both source projects’ software license notices are retained in `public/`.

@@ -1,5 +1,18 @@
 # Feedback timing across classrooms
 
+**[Live Demo · Feedback study](https://business-reasoning.limingrui2.chatgpt.site/#campus)**  ·  [Source](product/public/)  ·  [Architecture & walkthrough](product/README.md)  ·  [Test runs](https://github.com/limingrui679-design/feedback-timing-across-classrooms/actions/workflows/product.yml)
+
+Change the unit of calibration from a course to a campus. Track both interval width and coverage across institutions.
+
+<details>
+<summary>Preview on desktop and mobile</summary>
+
+[![Feedback timing across classrooms · Feedback study on desktop](product/screens/desktop.png)](https://business-reasoning.limingrui2.chatgpt.site/#campus)
+
+[Mobile view](product/screens/mobile.png) · [Reproduce these results](product/README.md#verification)
+
+</details>
+
 Can results from other campuses tell an instructor what to expect when returning quiz feedback immediately or after a delay? A reanalysis of **2,081 enrollments, 38 courses and 15 campuses** in the ManyClasses 1 experiment.
 
 **[Explore the campus forecasts →](https://limingrui679-design.github.io/feedback-timing-across-classrooms/)** · [Course-level data](data/classes.csv) · [Evaluation protocol](PROTOCOL.md)

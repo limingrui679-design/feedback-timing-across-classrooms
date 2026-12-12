@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "training": {
+    "id": "berkeley",
+    "groups": [
+      "Men",
+      "Women"
+    ],
+    "strata": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "cells": [
+      [
+        [
+          512,
+          825
+        ],
+        [
+          353,
+          560
+        ],
+        [
+          120,
+          325
+        ],
+        [
+          138,
+          417
+        ],
+        [
+          53,
+          191
+        ],
+        [
+          22,
+          373
+        ]
+      ],
+      [
+        [
+          89,
+          108
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          202,
+          593
+        ],
+        [
+          131,
+          375
+        ],
+        [
+          94,
+          393
+        ],
+        [
+          24,
+          341
+        ]
+      ]
+    ]
+  },
+  "transfer": [
+    {
+      "id": "east",
+      "groups": [
+        "American",
+        "Southwest"
+      ],
+      "strata": [
+        "Charlotte",
+        "Orlando"
+      ],
+      "airports": [
+        "CLT",
+        "MCO"
+      ],
+      "cells": [
+        [
+          [
+            8917,
+            10918
+          ],
+          [
+            1223,
+            1358
+          ]
+        ],
+        [
+          [
+            222,
+            296
+          ],
+          [
+            2930,
+            3359
+          ]
+        ]
+      ],
+      "excluded": [
+        [
+          {
+            "cancelled": 100,
+            "diverted": 13,
+            "unknown": 0
+          },
+          {
+            "cancelled": 106,
+            "diverted": 2,
+            "unknown": 0
+          }
+        ],
+        [
+          {
+            "cancelled": 0,
+            "diverted": 0,
+            "unknown": 0
+          },
+          {
+            "cancelled": 264,
+            "diverted": 3,
+            "unknown": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "west",
+      "groups": [
+        "United",
+        "Delta"
+      ],
+      "strata": [
+        "San Francisco",
+        "Chicago O’Hare"
+      ],
+      "airports": [
+        "SFO",
+        "ORD"
+      ],
+      "cells": [
+        [
+          [
+            4400,
+            5017
+          ],
+          [
+            7212,
+            8283
+          ]
+        ],
+        [
+          [
+            1048,
+            1146
+          ],
+          [
+            980,
+            1086
+          ]
+        ]
+      ],
+      "excluded": [
+        [
+          {
+            "cancelled": 21,
+            "diverted": 11,
+            "unknown": 0
+          },
+          {
+            "cancelled": 50,
+            "diverted": 8,
+            "unknown": 0
+          }
+        ],
+        [
+          {
+            "cancelled": 0,
+            "diverted": 1,
+            "unknown": 0
+          },
+          {
+            "cancelled": 1,
+            "diverted": 0,
+            "unknown": 0
+          }
+        ]
+      ]
+    }
+  ]
+}

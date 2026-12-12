@@ -1,0 +1,41 @@
+{
+  "study": "ManyClasses 1",
+  "attribution": "Emily R. Fyfe and colleagues, ManyClasses 1 research collaboration",
+  "paper_doi": "https://doi.org/10.1177/25152459211027575",
+  "release": "https://osf.io/q84t7/",
+  "inputs": {
+    "students": {
+      "file": "manyclasses_student_outcomes_and_moderators.csv",
+      "version": 1,
+      "url": "https://osf.io/download/g7q4w/",
+      "sha256": "b9cc521f92c4ddf8cae310908d7793f72e24a6b00d0ba199c40aac1789b64028",
+      "bytes": 405965,
+      "version_url": "https://files.osf.io/v1/resources/q84t7/providers/osfstorage/5eea22ec89c97e00331fb3eb?version=1"
+    },
+    "classes": {
+      "file": "manyclasses_class_moderators.csv",
+      "version": 1,
+      "url": "https://osf.io/download/tjkyr/",
+      "sha256": "9f7b3b897044d41c9b9fc788e9c8bbd7c6e1991eec8cd1087c32d76e8fd4d06a",
+      "bytes": 6590,
+      "version_url": "https://files.osf.io/v1/resources/q84t7/providers/osfstorage/5ed15a4baeeb6d038d086f47?version=1"
+    }
+  },
+  "aggregate": {
+    "file": "classes.csv",
+    "sha256": "2b9e16131033adfd38b03637a51a309fc378e397c8f2f808ee367c59d470cacc"
+  },
+  "counts": {
+    "institutions": 15,
+    "courses": 38,
+    "enrollments": 2081,
+    "distinct_students": 2068,
+    "students_in_multiple_courses": 13,
+    "single_course_enrollments": 2055,
+    "courses_by_feedback_content": {
+      "Correct answer": 17,
+      "Explanation": 16,
+      "Verification": 5
+    }
+  }
+}
