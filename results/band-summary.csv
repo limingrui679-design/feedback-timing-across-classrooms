@@ -1,0 +1,13 @@
+population,seed,target,method,courses,campuses,covered_courses,covered_campuses,mean_width
+all,0,50,campus,38,15,25,8,0.391758572234
+all,0,50,course,38,15,20,6,0.235201022398
+all,0,75,campus,38,15,31,10,0.745922320614
+all,0,75,course,38,15,28,9,0.440793157652
+all,0,80,campus,38,15,36,13,1.160915651413
+all,0,80,course,38,15,28,9,0.567598032169
+single_course,0,50,campus,38,15,25,9,0.399912669364
+single_course,0,50,course,38,15,19,5,0.239527511398
+single_course,0,75,campus,38,15,31,10,0.766687828826
+single_course,0,75,course,38,15,26,9,0.450270435335
+single_course,0,80,campus,38,15,36,13,1.151829924194
+single_course,0,80,course,38,15,27,10,0.572597497505

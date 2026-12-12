@@ -5,8 +5,10 @@ verify:
 	$(PYTHON) -m unittest discover -s tests -v
 	$(PYTHON) -m study.evaluate
 	$(PYTHON) -m study.reference
+	$(PYTHON) -m study.bands
 
 reproduce:
+	$(PYTHON) -m study.bands --write
 	$(PYTHON) -m study.evaluate --write
 	$(PYTHON) -m study.reference
 

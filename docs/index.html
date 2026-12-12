@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf8f2"><meta name="description" content="Explore how well feedback-timing forecasts cover 38 courses across 15 held-out campuses in ManyClasses 1.">
+<title>Feedback Across Classrooms · Campus forecast explorer</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#explore">Skip to the chart</a>
+<header><div class="wrap nav"><span class="brand"><span class="mark" aria-hidden="true"></span>Feedback Across Classrooms</span><a href="https://github.com/limingrui679-design/feedback-timing-across-classrooms">Repository ↗</a></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="source">ManyClasses 1 / Classroom assessment</p><h1>How far does a classroom forecast travel?</h1>
+<p class="lead">Students received quiz feedback immediately or after a delay. Can a prediction from other campuses capture the result in every course at a new one?</p></div>
+<div class="scorecard"><p class="caps">All courses covered · primary split</p><h2><span id="hero-count">10</span><small> / 15 campuses</small></h2>
+<div class="mini" id="mini" aria-hidden="true"></div><p id="hero-detail">Campus-calibrated bands at a 75% nominal target.</p></div></section>
+<section class="chart-card" id="explore" aria-labelledby="chart-title">
+<div class="chart-head"><div><p class="caps">Prediction bands</p><h2 id="chart-title">One row per campus</h2></div>
+<div class="controls"><label>Calibration unit<select id="method"><option value="campus">Campus maximum</option><option value="course">Individual course</option></select></label>
+<label>Coverage target<select id="target"><option>50%</option><option selected>75%</option><option>80%</option></select></label></div></div>
+<p class="explain">A band covers a campus when every course dot falls inside it. Positive outcomes favour immediate feedback.</p>
+<div class="legend"><span><i class="band-key"></i>Forecast band</span><span><i class="hit"></i>Covered course</span><span><i class="miss"></i>Outside band</span></div>
+<div class="plot-grid axis"><span>Campus</span><div class="track numbers"><span style="left:0%">−0.8</span><span style="left:25%">−0.4</span><span style="left:50%">0</span><span style="left:75%">+0.4</span><span style="left:100%">+0.8</span></div><span>Inside</span></div>
+<div id="plot" role="list" aria-label="Course contrasts by campus"></div>
+<p class="axis-title">Observed immediate minus delayed score · standardised units</p>
+<div id="metrics" class="metrics" aria-live="polite"></div>
+<details><summary>Read course values and interval endpoints</summary><div id="records"></div></details>
+</section>
+<section class="notes"><article><h2>How to read the bands</h2><p>Five campuses fit a common forecast, seven set the interval width and three test it. Rotating the test campuses gives each of the 38 courses one held-out prediction. Campus calibration uses the largest course error at each calibration site.</p></article><article><h2>How stable is coverage?</h2><p>At the 75% target, changing the split 30 times put all courses inside the campus-calibrated band at 9 to 13 of the 15 campuses. The course-calibrated range was 7 to 11. These splits reuse the same classrooms.</p>
+<a href="https://github.com/limingrui679-design/feedback-timing-across-classrooms/blob/main/results/band-splits.csv">Inspect all splits ↗</a></article></section>
+<footer><a href="https://doi.org/10.1177/25152459211027575">Original experiment ↗</a><a href="https://github.com/limingrui679-design/feedback-timing-across-classrooms/blob/main/PROTOCOL.md">Evaluation protocol ↗</a><a href="https://github.com/limingrui679-design/feedback-timing-across-classrooms/blob/main/results/bands.csv">Downloadable forecasts ↗</a></footer>
+</main><script src="explorer.js" defer></script></body></html>
