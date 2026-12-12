@@ -1,0 +1,179 @@
+{
+  "name": "Business Reasoning",
+  "key": "education",
+  "ink": "#8c3417",
+  "pale": "#fff1e4",
+  "bg": "#163f42",
+  "accent": "#ffbb8d",
+  "headline": "A new cohort changes the odds.",
+  "context": "Open University  /  15,849 learners",
+  "cap": "Failure or withdrawal rates by cohort",
+  "nav": "Cohort shift",
+  "repo": "https://github.com/limingrui679-design/business-reasoning-studio/tree/main/product/validation",
+  "tag": "Open University · 15,849 learners",
+  "title": "Can a forecast travel to a new cohort?",
+  "lead": "Failure or withdrawal fell by 4.78 percentage points across six modules. Once we hold the module mix fixed, the fall is still 4.56 points. Most of the difference is inside the modules.",
+  "source": "Open University Learning Analytics Dataset · October 2013 and 2014 · CC BY 4.0",
+  "method": "Use recorded activity through day 27. Assign each eligible learner to one record, fit and calibrate on October 2013, then evaluate October 2014. A new module falls back to the pooled activity estimate. The mix comparison holds the 2013 shares fixed.",
+  "scope": "The cohorts exclude students who had already left by the cutoff. These outcomes reflect historical learning records. They do not measure how much the exercises on this site help learners.",
+  "views": [
+    {
+      "id": "course-mix",
+      "label": "Course mix",
+      "axis": "Failure or withdrawal rate",
+      "unit": "percent",
+      "note": "The standardized row gives 2014 outcomes the earlier mix of modules.",
+      "question": "Could enrolment mix explain the fall?",
+      "read": "Changing the weights shifts the later outcome by just 0.22 percentage points. This describes two cohorts without attributing the change to a teaching intervention.",
+      "rows": [
+        [
+          "2013",
+          41.8023,
+          null,
+          null,
+          "Earlier October cohort"
+        ],
+        [
+          "2014",
+          37.0195,
+          null,
+          null,
+          "Later October cohort"
+        ],
+        [
+          "2014 reweighted",
+          37.2417,
+          null,
+          null,
+          "2013 module shares"
+        ]
+      ],
+      "goal": 40,
+      "step": 1,
+      "precision": 2,
+      "direction": "le"
+    },
+    {
+      "id": "model-check",
+      "label": "Model check",
+      "axis": "Mean squared probability error",
+      "unit": "Brier score",
+      "note": "6,529 students in six shared modules. Smaller values mean smaller errors.",
+      "question": "Which forecast would you keep?",
+      "read": "The module-specific estimate reduces error compared with pooled activity alone. It still overpredicts the outcome by 3.38 points.",
+      "rows": [
+        [
+          "Constant",
+          0.235321,
+          null,
+          null,
+          "+4.66 pp forecast bias"
+        ],
+        [
+          "Activity only",
+          0.217139,
+          null,
+          null,
+          "+4.05 pp forecast bias"
+        ],
+        [
+          "With module",
+          0.209199,
+          null,
+          null,
+          "+3.38 pp forecast bias"
+        ]
+      ],
+      "goal": 0.215,
+      "step": 0.001,
+      "precision": 4,
+      "direction": "le"
+    },
+    {
+      "id": "unseen-module",
+      "label": "Unseen module",
+      "axis": "Absolute forecast bias",
+      "unit": "percentage points",
+      "note": "Absolute gap between predicted and observed cohort rates. The table shows the sign.",
+      "question": "Where does the forecast fail?",
+      "read": "The new module CCC has no local calibration history. Its fallback prediction underestimates risk by 7.14 points. Direction matters when resources follow the forecast.",
+      "rows": [
+        [
+          "Shared modules",
+          3.3802,
+          null,
+          null,
+          "6,529 students · signed gap +3.38 pp"
+        ],
+        [
+          "New module CCC",
+          7.137,
+          null,
+          null,
+          "1,641 students · signed gap -7.14 pp"
+        ]
+      ],
+      "goal": 5,
+      "step": 0.5,
+      "precision": 2,
+      "direction": "le"
+    },
+    {
+      "id": "by-module",
+      "label": "By module",
+      "axis": "Absolute forecast bias across shared modules",
+      "unit": "percentage points",
+      "note": "Compare errors within each module before using the pooled result.",
+      "question": "Which modules need review?",
+      "read": "A small overall error can conceal larger errors in individual modules. Review the signed differences with the sample sizes.",
+      "rows": [
+        [
+          "AAA",
+          0.2597,
+          null,
+          null,
+          "317 students · signed gap -0.26 pp"
+        ],
+        [
+          "BBB",
+          6.8021,
+          null,
+          null,
+          "1723 students · signed gap +6.80 pp"
+        ],
+        [
+          "DDD",
+          2.6582,
+          null,
+          null,
+          "1272 students · signed gap +2.66 pp"
+        ],
+        [
+          "EEE",
+          2.6211,
+          null,
+          null,
+          "813 students · signed gap +2.62 pp"
+        ],
+        [
+          "FFF",
+          4.4362,
+          null,
+          null,
+          "1689 students · signed gap +4.44 pp"
+        ],
+        [
+          "GGG",
+          3.5989,
+          null,
+          null,
+          "715 students · signed gap -3.60 pp"
+        ]
+      ],
+      "goal": 5,
+      "step": 0.5,
+      "precision": 2,
+      "direction": "le"
+    }
+  ]
+}

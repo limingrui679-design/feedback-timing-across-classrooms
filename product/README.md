@@ -86,3 +86,9 @@ Save a baseline in the relevant view, change one input and open **Compare**. Eac
 - **Did changing the mix change the answer?** Compare the crude and standardized rates using the same within-group data. Change the mix once. Explain which weights moved before revising your answer.
 - **Which conclusion survives a change of weights?** Choose one case and vary the mix. Find the lowest and highest possible contrasts before testing a tolerance. Treat the tolerance as a discussion choice.
 - **What does it mean to cover a campus?** Hold the target and split fixed. Change the calibration unit and compare interval width with the number of campuses where every course is covered. Coverage alone cannot identify a teaching effect.
+
+## Can a forecast travel to a new cohort?
+
+Failure or withdrawal fell by 4.78 percentage points across six modules. Once we hold the module mix fixed, the fall is still 4.56 points. Most of the difference is inside the modules.
+
+[Open the comparison](https://business-reasoning.limingrui2.chatgpt.site/?study=course-mix) · [Data and method](validation/README.md) · [Recomputed results](validation/results.json)

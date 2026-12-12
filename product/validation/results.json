@@ -1,0 +1,250 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip",
+  "sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4",
+  "flow": {
+    "october_records": 20105,
+    "already_left_by_day27": 3182,
+    "no_registration_by_day27": 27,
+    "repeat_eligible_records_removed": 1047,
+    "interaction_rows_scanned": 10655280,
+    "unique_people": 15849,
+    "no_recorded_active_day": 705
+  },
+  "fit_n": 5161,
+  "calibration_n": 2518,
+  "test_n": 8170,
+  "tuning": [
+    {
+      "strength": 1,
+      "brier": 0.210222
+    },
+    {
+      "strength": 5,
+      "brier": 0.210303
+    },
+    {
+      "strength": 25,
+      "brier": 0.210698
+    },
+    {
+      "strength": 125,
+      "brier": 0.212575
+    },
+    {
+      "strength": 625,
+      "brier": 0.217501
+    },
+    {
+      "strength": null,
+      "brier": 0.224126
+    }
+  ],
+  "selected_strength": 1,
+  "calibration": {
+    "constant": {
+      "n": 2518,
+      "events": 1059,
+      "rate_pct": 42.0572,
+      "forecast_pct": 41.678,
+      "bias_pp": -0.3792,
+      "brier": 0.243706,
+      "auc": 0.5,
+      "ece10_pp": 0.3792
+    },
+    "pooled": {
+      "n": 2518,
+      "events": 1059,
+      "rate_pct": 42.0572,
+      "forecast_pct": 41.4634,
+      "bias_pp": -0.5938,
+      "brier": 0.224126,
+      "auc": 0.65564,
+      "ece10_pp": 0.5938
+    },
+    "calibrated": {
+      "n": 2518,
+      "events": 1059,
+      "rate_pct": 42.0572,
+      "forecast_pct": 41.33,
+      "bias_pp": -0.7272,
+      "brier": 0.210222,
+      "auc": 0.70505,
+      "ece10_pp": 2.1187
+    }
+  },
+  "common": {
+    "constant": {
+      "n": 6529,
+      "events": 2417,
+      "rate_pct": 37.0195,
+      "forecast_pct": 41.678,
+      "bias_pp": 4.6585,
+      "brier": 0.235321,
+      "auc": 0.5,
+      "ece10_pp": 4.6585
+    },
+    "pooled": {
+      "n": 6529,
+      "events": 2417,
+      "rate_pct": 37.0195,
+      "forecast_pct": 41.0696,
+      "bias_pp": 4.0501,
+      "brier": 0.217139,
+      "auc": 0.65097,
+      "ece10_pp": 4.3299
+    },
+    "calibrated": {
+      "n": 6529,
+      "events": 2417,
+      "rate_pct": 37.0195,
+      "forecast_pct": 40.3997,
+      "bias_pp": 3.3802,
+      "brier": 0.209199,
+      "auc": 0.68343,
+      "ece10_pp": 3.9116
+    }
+  },
+  "new_module": {
+    "constant": {
+      "n": 1641,
+      "events": 801,
+      "rate_pct": 48.8117,
+      "forecast_pct": 41.678,
+      "bias_pp": -7.1337,
+      "brier": 0.254948,
+      "auc": 0.5,
+      "ece10_pp": 7.1337
+    },
+    "pooled": {
+      "n": 1641,
+      "events": 801,
+      "rate_pct": 48.8117,
+      "forecast_pct": 41.6747,
+      "bias_pp": -7.137,
+      "brier": 0.232288,
+      "auc": 0.67274,
+      "ece10_pp": 7.137
+    },
+    "calibrated": {
+      "n": 1641,
+      "events": 801,
+      "rate_pct": 48.8117,
+      "forecast_pct": 41.6747,
+      "bias_pp": -7.137,
+      "brier": 0.232288,
+      "auc": 0.67274,
+      "ece10_pp": 7.137
+    }
+  },
+  "mix": {
+    "earlier_pct": 41.8023,
+    "later_pct": 37.0195,
+    "later_standardized_pct": 37.2417,
+    "raw_change_pp": -4.7829,
+    "within_pp": -4.5606,
+    "mix_pp": -0.2223
+  },
+  "paired": {
+    "delta_brier": -0.00794,
+    "omit_module": {
+      "AAA": -0.008245,
+      "BBB": -0.007362,
+      "DDD": -0.008586,
+      "EEE": -0.007331,
+      "FFF": -0.009267,
+      "GGG": -0.007001
+    }
+  },
+  "by_module": {
+    "AAA": {
+      "earlier_n": 369,
+      "earlier_events": 91,
+      "earlier_rate_pct": 24.6612,
+      "later": {
+        "n": 317,
+        "events": 83,
+        "rate_pct": 26.183,
+        "forecast_pct": 25.9233,
+        "bias_pp": -0.2597,
+        "brier": 0.192815,
+        "auc": 0.57602,
+        "ece10_pp": 7.2346
+      }
+    },
+    "BBB": {
+      "earlier_n": 1834,
+      "earlier_events": 763,
+      "earlier_rate_pct": 41.6031,
+      "later": {
+        "n": 1723,
+        "events": 608,
+        "rate_pct": 35.2873,
+        "forecast_pct": 42.0894,
+        "bias_pp": 6.8021,
+        "brier": 0.221216,
+        "auc": 0.6094,
+        "ece10_pp": 6.8021
+      }
+    },
+    "DDD": {
+      "earlier_n": 1647,
+      "earlier_events": 819,
+      "earlier_rate_pct": 49.7268,
+      "later": {
+        "n": 1272,
+        "events": 558,
+        "rate_pct": 43.8679,
+        "forecast_pct": 46.5261,
+        "bias_pp": 2.6582,
+        "brier": 0.218572,
+        "auc": 0.6872,
+        "ece10_pp": 3.0267
+      }
+    },
+    "EEE": {
+      "earlier_n": 924,
+      "earlier_events": 317,
+      "earlier_rate_pct": 34.3074,
+      "later": {
+        "n": 813,
+        "events": 245,
+        "rate_pct": 30.1353,
+        "forecast_pct": 32.7564,
+        "bias_pp": 2.6211,
+        "brier": 0.178787,
+        "auc": 0.72055,
+        "ece10_pp": 2.9849
+      }
+    },
+    "FFF": {
+      "earlier_n": 1981,
+      "earlier_events": 888,
+      "earlier_rate_pct": 44.8258,
+      "later": {
+        "n": 1689,
+        "events": 651,
+        "rate_pct": 38.5435,
+        "forecast_pct": 42.9797,
+        "bias_pp": 4.4362,
+        "brier": 0.202282,
+        "auc": 0.71901,
+        "ece10_pp": 4.4755
+      }
+    },
+    "GGG": {
+      "earlier_n": 924,
+      "earlier_events": 332,
+      "earlier_rate_pct": 35.9307,
+      "later": {
+        "n": 715,
+        "events": 272,
+        "rate_pct": 38.042,
+        "forecast_pct": 34.4431,
+        "bias_pp": -3.5989,
+        "brier": 0.221752,
+        "auc": 0.62489,
+        "ece10_pp": 3.7133
+      }
+    }
+  }
+}
