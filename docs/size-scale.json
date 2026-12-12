@@ -1,0 +1,124 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "target": 50,
+      "unit": "Course",
+      "rule": "Constant width",
+      "covered": 20,
+      "fully_covered": 6,
+      "score": 0.494272,
+      "width": 0.235201
+    },
+    {
+      "seed": 0,
+      "target": 50,
+      "unit": "Campus",
+      "rule": "Constant width",
+      "covered": 25,
+      "fully_covered": 8,
+      "score": 0.555264,
+      "width": 0.391759
+    },
+    {
+      "seed": 0,
+      "target": 50,
+      "unit": "Course",
+      "rule": "Enrollment-scaled",
+      "covered": 19,
+      "fully_covered": 6,
+      "score": 0.509981,
+      "width": 0.297465
+    },
+    {
+      "seed": 0,
+      "target": 50,
+      "unit": "Campus",
+      "rule": "Enrollment-scaled",
+      "covered": 25,
+      "fully_covered": 8,
+      "score": 0.582316,
+      "width": 0.449652
+    },
+    {
+      "seed": 0,
+      "target": 75,
+      "unit": "Course",
+      "rule": "Constant width",
+      "covered": 28,
+      "fully_covered": 9,
+      "score": 0.722763,
+      "width": 0.440793
+    },
+    {
+      "seed": 0,
+      "target": 75,
+      "unit": "Campus",
+      "rule": "Constant width",
+      "covered": 31,
+      "fully_covered": 10,
+      "score": 0.906999,
+      "width": 0.745922
+    },
+    {
+      "seed": 0,
+      "target": 75,
+      "unit": "Course",
+      "rule": "Enrollment-scaled",
+      "covered": 28,
+      "fully_covered": 8,
+      "score": 0.738976,
+      "width": 0.547257
+    },
+    {
+      "seed": 0,
+      "target": 75,
+      "unit": "Campus",
+      "rule": "Enrollment-scaled",
+      "covered": 35,
+      "fully_covered": 12,
+      "score": 0.774407,
+      "width": 0.726102
+    },
+    {
+      "seed": 0,
+      "target": 80,
+      "unit": "Course",
+      "rule": "Constant width",
+      "covered": 28,
+      "fully_covered": 9,
+      "score": 0.870712,
+      "width": 0.567598
+    },
+    {
+      "seed": 0,
+      "target": 80,
+      "unit": "Campus",
+      "rule": "Constant width",
+      "covered": 36,
+      "fully_covered": 13,
+      "score": 1.189033,
+      "width": 1.160916
+    },
+    {
+      "seed": 0,
+      "target": 80,
+      "unit": "Course",
+      "rule": "Enrollment-scaled",
+      "covered": 31,
+      "fully_covered": 9,
+      "score": 0.707254,
+      "width": 0.597504
+    },
+    {
+      "seed": 0,
+      "target": 80,
+      "unit": "Campus",
+      "rule": "Enrollment-scaled",
+      "covered": 37,
+      "fully_covered": 14,
+      "score": 1.007674,
+      "width": 0.982457
+    }
+  ]
+}

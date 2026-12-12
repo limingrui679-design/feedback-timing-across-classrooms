@@ -1,0 +1,133 @@
+seed,target,unit,rule,covered,fully_covered,score,width
+0,50,Course,Constant width,20,6,0.494272,0.235201
+0,50,Campus,Constant width,25,8,0.555264,0.391759
+0,50,Course,Enrollment-scaled,19,6,0.509981,0.297465
+0,50,Campus,Enrollment-scaled,25,8,0.582316,0.449652
+0,75,Course,Constant width,28,9,0.722763,0.440793
+0,75,Campus,Constant width,31,10,0.906999,0.745922
+0,75,Course,Enrollment-scaled,28,8,0.738976,0.547257
+0,75,Campus,Enrollment-scaled,35,12,0.774407,0.726102
+0,80,Course,Constant width,28,9,0.870712,0.567598
+0,80,Campus,Constant width,36,13,1.189033,1.160916
+0,80,Course,Enrollment-scaled,31,9,0.707254,0.597504
+0,80,Campus,Enrollment-scaled,37,14,1.007674,0.982457
+1,75,Course,Constant width,31,10,0.793818,0.53082
+1,75,Campus,Constant width,34,11,1.061787,0.96215
+1,75,Course,Enrollment-scaled,30,9,0.688382,0.521435
+1,75,Campus,Enrollment-scaled,34,11,0.783881,0.73476
+2,75,Course,Constant width,27,9,0.774353,0.436249
+2,75,Campus,Constant width,34,12,1.063177,0.888833
+2,75,Course,Enrollment-scaled,33,11,0.745974,0.62155
+2,75,Campus,Enrollment-scaled,35,12,0.90727,0.842412
+3,75,Course,Constant width,27,8,0.829526,0.497717
+3,75,Campus,Constant width,33,11,1.094898,1.001029
+3,75,Course,Enrollment-scaled,31,8,0.712765,0.631021
+3,75,Campus,Enrollment-scaled,36,13,0.875954,0.8471
+4,75,Course,Constant width,32,11,0.773307,0.526304
+4,75,Campus,Constant width,34,12,0.995841,0.850128
+4,75,Course,Enrollment-scaled,31,9,0.686706,0.531086
+4,75,Campus,Enrollment-scaled,34,12,0.782663,0.716498
+5,75,Course,Constant width,31,10,0.727042,0.450607
+5,75,Campus,Constant width,33,11,0.943073,0.775219
+5,75,Course,Enrollment-scaled,29,8,0.696434,0.437022
+5,75,Campus,Enrollment-scaled,33,11,0.750975,0.60502
+6,75,Course,Constant width,31,9,0.764444,0.47903
+6,75,Campus,Constant width,34,11,0.923662,0.828955
+6,75,Course,Enrollment-scaled,29,8,0.688496,0.501489
+6,75,Campus,Enrollment-scaled,37,14,0.840488,0.811566
+7,75,Course,Constant width,30,9,0.743378,0.451332
+7,75,Campus,Constant width,34,12,0.996612,0.821337
+7,75,Course,Enrollment-scaled,29,8,0.723347,0.503768
+7,75,Campus,Enrollment-scaled,33,11,0.811564,0.721411
+8,75,Course,Constant width,33,11,0.863153,0.586062
+8,75,Campus,Constant width,34,12,1.181095,0.956197
+8,75,Course,Enrollment-scaled,29,10,0.827146,0.601136
+8,75,Campus,Enrollment-scaled,31,10,0.876847,0.695264
+9,75,Course,Constant width,28,8,0.777878,0.402836
+9,75,Campus,Constant width,33,11,1.115589,0.893141
+9,75,Course,Enrollment-scaled,28,8,0.668791,0.444985
+9,75,Campus,Enrollment-scaled,34,12,0.796075,0.721128
+10,75,Course,Constant width,32,10,0.792188,0.50356
+10,75,Campus,Constant width,35,13,1.11368,1.019821
+10,75,Course,Enrollment-scaled,31,9,0.753708,0.534554
+10,75,Campus,Enrollment-scaled,34,12,0.807302,0.696761
+11,75,Course,Constant width,29,8,0.78228,0.483554
+11,75,Campus,Constant width,32,10,0.840358,0.688052
+11,75,Course,Enrollment-scaled,29,8,0.736078,0.509218
+11,75,Campus,Enrollment-scaled,33,11,0.79906,0.72511
+12,75,Course,Constant width,30,10,0.762858,0.478921
+12,75,Campus,Constant width,35,12,0.931487,0.842118
+12,75,Course,Enrollment-scaled,27,7,0.715877,0.481441
+12,75,Campus,Enrollment-scaled,33,10,0.75215,0.700781
+13,75,Course,Constant width,30,9,0.836514,0.535609
+13,75,Campus,Constant width,34,12,0.910704,0.73416
+13,75,Course,Enrollment-scaled,31,9,0.775899,0.528474
+13,75,Campus,Enrollment-scaled,33,11,0.832748,0.679073
+14,75,Course,Constant width,30,10,0.803506,0.488434
+14,75,Campus,Constant width,32,11,0.939098,0.746544
+14,75,Course,Enrollment-scaled,31,10,0.79263,0.53209
+14,75,Campus,Enrollment-scaled,33,11,0.834639,0.68415
+15,75,Course,Constant width,29,8,0.759386,0.488656
+15,75,Campus,Constant width,34,12,1.122411,0.972494
+15,75,Course,Enrollment-scaled,31,10,0.753315,0.567346
+15,75,Campus,Enrollment-scaled,34,12,0.905163,0.821252
+16,75,Course,Constant width,26,7,0.746912,0.470484
+16,75,Campus,Constant width,30,9,0.989314,0.84415
+16,75,Course,Enrollment-scaled,28,8,0.665473,0.512508
+16,75,Campus,Enrollment-scaled,37,14,0.774697,0.751542
+17,75,Course,Constant width,30,9,0.733974,0.473481
+17,75,Campus,Constant width,35,13,1.0116,0.927691
+17,75,Course,Enrollment-scaled,28,8,0.664661,0.504481
+17,75,Campus,Enrollment-scaled,37,14,0.796409,0.772357
+18,75,Course,Constant width,28,7,0.730636,0.439995
+18,75,Campus,Constant width,34,12,1.080834,0.908335
+18,75,Course,Enrollment-scaled,26,8,0.691885,0.43937
+18,75,Campus,Enrollment-scaled,30,11,0.86785,0.705241
+19,75,Course,Constant width,26,8,0.834238,0.525188
+19,75,Campus,Constant width,32,11,1.065829,0.945519
+19,75,Course,Enrollment-scaled,24,7,0.785254,0.469765
+19,75,Campus,Enrollment-scaled,32,10,0.821553,0.769646
+20,75,Course,Constant width,28,8,0.697557,0.338818
+20,75,Campus,Constant width,30,10,1.009087,0.828527
+20,75,Course,Enrollment-scaled,29,8,0.611588,0.458589
+20,75,Campus,Enrollment-scaled,34,11,0.793799,0.737102
+21,75,Course,Constant width,29,9,0.694992,0.384828
+21,75,Campus,Constant width,34,11,0.983522,0.908326
+21,75,Course,Enrollment-scaled,31,9,0.664636,0.552161
+21,75,Campus,Enrollment-scaled,37,14,0.823249,0.795454
+22,75,Course,Constant width,30,10,0.771782,0.544293
+22,75,Campus,Constant width,32,10,0.908936,0.683034
+22,75,Course,Enrollment-scaled,33,11,0.718888,0.590646
+22,75,Campus,Enrollment-scaled,32,10,0.835385,0.699297
+23,75,Course,Constant width,31,9,0.764417,0.431478
+23,75,Campus,Constant width,33,11,1.001643,0.842416
+23,75,Course,Enrollment-scaled,30,9,0.717743,0.51659
+23,75,Campus,Enrollment-scaled,31,9,0.789866,0.645309
+24,75,Course,Constant width,31,10,0.825007,0.560813
+24,75,Campus,Constant width,34,12,0.963063,0.848948
+24,75,Course,Enrollment-scaled,30,9,0.728207,0.537871
+24,75,Campus,Enrollment-scaled,32,10,0.73539,0.681786
+25,75,Course,Constant width,29,8,0.74961,0.447604
+25,75,Campus,Constant width,31,10,0.916707,0.656144
+25,75,Course,Enrollment-scaled,25,7,0.713125,0.4885
+25,75,Campus,Enrollment-scaled,34,12,0.719471,0.671336
+26,75,Course,Constant width,28,8,0.817513,0.474163
+26,75,Campus,Constant width,34,11,0.910488,0.810183
+26,75,Course,Enrollment-scaled,30,8,0.701366,0.499227
+26,75,Campus,Enrollment-scaled,32,9,0.741053,0.671668
+27,75,Course,Constant width,26,7,0.747018,0.442543
+27,75,Campus,Constant width,34,12,1.076473,0.917325
+27,75,Course,Enrollment-scaled,27,7,0.715461,0.545833
+27,75,Campus,Enrollment-scaled,32,10,0.811505,0.687178
+28,75,Course,Constant width,30,9,0.72285,0.448349
+28,75,Campus,Constant width,34,12,1.083061,0.973502
+28,75,Course,Enrollment-scaled,29,7,0.695399,0.448523
+28,75,Campus,Enrollment-scaled,32,10,0.803901,0.731968
+29,75,Course,Constant width,28,9,0.833998,0.506815
+29,75,Campus,Constant width,30,10,1.029063,0.804583
+29,75,Course,Enrollment-scaled,29,9,0.732998,0.507111
+29,75,Campus,Enrollment-scaled,32,10,0.789179,0.687219
+30,75,Course,Constant width,30,9,0.774932,0.466731
+30,75,Campus,Constant width,33,11,1.150277,1.04631
+30,75,Course,Enrollment-scaled,31,9,0.738131,0.486066
+30,75,Campus,Enrollment-scaled,33,11,0.832227,0.720628

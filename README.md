@@ -6,6 +6,8 @@ Can results from other campuses tell an instructor what to expect when returning
 
 [![Paired campus-by-campus plot showing course outcomes and 75% prediction bands. Course calibration covered all courses in 9 campuses and campus calibration in 10.](results/campus-bands.png)](https://limingrui679-design.github.io/feedback-timing-across-classrooms/)
 
+[Test enrollment-scaled bands at the same target](https://limingrui679-design.github.io/feedback-timing-across-classrooms/size-scale.html) · [31 paired partitions](results/ENROLLMENT.md)
+
 ## How much coverage did the wider band buy?
 
 | Calibration unit | Courses inside | Campuses with every course inside | Mean band width |
