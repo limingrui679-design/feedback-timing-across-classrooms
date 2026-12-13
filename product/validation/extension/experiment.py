@@ -1,4 +1,4 @@
-"""Evaluate the existing activity-band estimator on learner-disjoint XuetangX logs."""
+"""Test activity forecasts with learner-disjoint samples on two platforms."""
 
 import argparse
 import hashlib
@@ -6,19 +6,19 @@ import json
 from pathlib import Path
 
 import numpy as np
-
+from horizon import build_ou
 from prepare import build, require
 
 HERE = Path(__file__).resolve().parent
 SHA = "b86409dab1779ce5b5dcfbabcab7414bb5c1d2decc421dc1ce8ed918968d1acd"
 
 
-def calc(data, strength):
-    a = np.zeros((2, 39, 4, 2), dtype=np.int64)
+def calc(data, strength, groups=39):
+    a = np.zeros((2, groups, 4, 2), dtype=np.int64)
     for course, band, split, y, n in data["cells"]:
         a[int(split == "test"), course, band - 1, y] += n
     require(
-        a.sum() == data["learners"] == 65241 and (a.sum(axis=(2, 3)) > 0).all(),
+        a.sum() == data["learners"] and (a.sum(axis=(2, 3)) > 0).all(),
         "folds or totals changed",
     )
     train, test = a
@@ -83,7 +83,7 @@ def calc(data, strength):
                 "gain": round(float(g[i]), 6),
                 "signed_gap_pp": [round(float(x[i]), 6) for x in gaps],
             }
-            for i in range(39)
+            for i in range(groups)
         ]
     return result
 
@@ -92,6 +92,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--root", type=Path)
     p.add_argument("--cache", type=Path)
+    p.add_argument("--ou", type=Path)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
     c = HERE / "counts.json"
@@ -99,6 +100,18 @@ def main():
     data = json.loads(c.read_text())
     if a.cache:
         require(build(a.cache) == data, "activity counts changed")
+    require(data["learners"] == 65241, "unexpected sample size")
+    book = HERE / "horizon.json"
+    require(
+        hashlib.sha256(book.read_bytes()).hexdigest()
+        == "74902bdf101f02cec1ab5790e244fc27133fec367c6aca487072d4c4cfc7c3fc",
+        "Open University counts changed",
+    )
+    ou = json.loads(book.read_text())
+    if a.ou:
+        require(build_ou(a.ou) == ou, "OU activity counts changed")
+    forward = {str(w): calc(ou, w, len(ou["pairs"])) for w in (5, 25, 100)}
+    print("OU", {k: v for k, v in forward["25"].items() if k != "courses"})
     stats = {str(w): calc(data, w) for w in (5, 25, 100)}
     for name, v in stats.items():
         print(name, {k: t for k, t in v.items() if k != "courses"})
@@ -114,20 +127,22 @@ def main():
                 [round(u, 3) for u in sub["gain_ci"]],
             ]
         )
+    u = forward["25"]
     out = {
         "title": "Does course context help on another learning platform?",
-        "answer": f"On {z['test']:,} held-out XuetangX learners, course context reduced Brier loss in {z['better_loss']} of 39 courses. The weighted absolute class gap fell from {z['abs_course_gap_pp'][0]:.2f} to {z['abs_course_gap_pp'][1]:.2f} pp, but grew in {z['larger_gap']} courses.",
+        "answer": f"On {z['test']:,} held-out XuetangX learners, course context reduced Brier loss in {z['better_loss']} of 39 courses. The weighted absolute class gap fell from {z['abs_course_gap_pp'][0]:.2f} to {z['abs_course_gap_pp'][1]:.2f} pp. On {u['test']:,} Open University learners, loss fell in {u['better_loss']} of nine groups. The interval for the UK average includes zero.",
         "metric": "Reduction in Brier loss per 1,000 learners",
         "unit": "",
         "digits": 3,
         "rows": rows,
-        "method": "Keep the first active course per learner and use only days 0–27. Refit the Open University rule on a public XuetangX split. Shrink course-specific rates toward the overall active-day rates. The preset weight is 25. Resample entire courses for the intervals.",
-        "boundary": "The outcome is later inactivity, not a failing grade. Classes are shared between folds, learners are separate. This retrospective split cannot test a live intervention.",
-        "source": "XuetangX · KDD Cup 2015 public training extract",
+        "method": "On each platform, take one course per learner, count activity on days 0–27 and predict no activity on days 30–39. Shrink course estimates toward each activity band’s rate with weight 25. Refit locally. Compare the XuetangX split with a 2013 to 2014 Open University replay.",
+        "boundary": "Inactivity refers to each platform’s recorded events. We compare people within each platform. The nine Open University groups span two intakes. These data cannot establish effects on grades or on participants in this studio.",
+        "source": "XuetangX (KDD Cup 2015) and Open University (OULAD)",
         "sourceUrl": "https://github.com/noonlay/MOOCdata/tree/fe4644fa2d592970ad319a0fd59d81ca7278a999",
         "details": {
             "sample": {k: v for k, v in data.items() if k != "cells"},
             "strengths": stats,
+            "aligned_ou": {"pairs": ou["pairs"], "strengths": forward},
         },
     }
     f = HERE / "results.json"

@@ -105,12 +105,12 @@ The records describe Open University cohorts. A better forecast does not measure
 
 ## Does course context help on another learning platform?
 
-On 16,235 held-out XuetangX learners, course context reduced Brier loss in 34 of 39 courses. The weighted absolute class gap fell from 4.93 to 1.70 pp, but grew in 5 courses.
+On 16,235 held-out XuetangX learners, course context reduced Brier loss in 34 of 39 courses. The weighted absolute class gap fell from 4.93 to 1.70 pp. On 10,376 Open University learners, loss fell in 5 of nine groups. The interval for the UK average includes zero.
 
-Keep the first active course per learner and use only days 0–27. Refit the Open University rule on a public XuetangX split. Shrink course-specific rates toward the overall active-day rates. The preset weight is 25. Resample entire courses for the intervals.
+On each platform, take one course per learner, count activity on days 0–27 and predict no activity on days 30–39. Shrink course estimates toward each activity band’s rate with weight 25. Refit locally. Compare the XuetangX split with a 2013 to 2014 Open University replay.
 
-The outcome is later inactivity, not a failing grade. Classes are shared between folds, learners are separate. This retrospective split cannot test a live intervention.
+Inactivity refers to each platform’s recorded events. We compare people within each platform. The nine Open University groups span two intakes. These data cannot establish effects on grades or on participants in this studio.
 
-[Explore all 4 comparisons](https://business-reasoning.limingrui2.chatgpt.site/?test=0.0) · [Run the experiment](validation/extension/README.md) · [Inspect the results](validation/extension/results.json)
+[Explore all 8 comparisons](https://business-reasoning.limingrui2.chatgpt.site/?test=0.0) · [Run the experiment](validation/extension/README.md) · [Inspect the results](validation/extension/results.json)
 
 Run `python3 product/validation/extension/views.py --check` from the repository root with Python 3.11+ to compare every chart with the checked results. Omit `--check` to rebuild the views.

@@ -23,3 +23,24 @@ python3 -B experiment.py --check --cache CACHE
 ```
 
 [prepare.py](prepare.py) rebuilds the same aggregate from timestamps. It verifies IDs, date ranges and split membership before any scoring. Public source credit goes to XuetangX and the KDD Cup 2015 organizers. The repository above supplies the pinned mirror.
+
+## Same outcome on two platforms
+
+The earlier Open University study used withdrawal or failure. Here the second comparison uses inactivity on **days 30–39** on both platforms. Features end on day 27. The two intervening days supply neither inputs nor labels.
+
+| Held-out sample | Groups with lower Brier loss | Improvement × 1,000 (95% interval) | Weighted absolute class gap |
+| --- | ---: | ---: | ---: |
+| XuetangX · 16,235 | 34 of 39 | 2.872 [1.631, 4.506] | 4.93 → 1.70 pp |
+| Open University · 10,376 | 5 of 9 | 1.018 [−0.315, 2.937] | 3.15 → 1.97 pp |
+
+Use [Open University Learning Analytics Dataset](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset) by Kuzilek, Hlosta and Zdrahal under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The packaged counts are our transformation. Among module and term pairs offered in both years, keep the first eligible enrollment with a positive click in the first 28 days. Break simultaneous starts by module code. Of 22,768 eligible enrollments, 21,940 unique people remain. Use 11,564 in 2013 for estimation and 10,376 in 2014 for scoring. The outcome is zero positive clicks in the ten-day window, including 1,881 events in 2014.
+
+The number of clicks and the KDD event log reflect different platform conventions. Models are refitted separately with the same bands, priors and evaluation formula. The smaller sample has only nine module and intake groups. Two sessions of the same module can be related. Resampling groups gives a sensitivity range and both UK intervals include zero. This result supports checking individual courses before changing the use of alerts.
+
+Download the [original archive](https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip) as `ou.zip`. Run these from this folder, using the XuetangX cache described above. Omitting both paths reproduces all estimates from the two anonymous tables.
+
+```sh
+python -B horizon.py --archive /path/to/ou.zip --check
+python -B experiment.py --ou /path/to/ou.zip --cache /path/to/cache --check
+python -B experiment.py --check
+```

@@ -1,6 +1,6 @@
 {
   "title": "Does course context help on another learning platform?",
-  "answer": "On 16,235 held-out XuetangX learners, course context reduced Brier loss in 34 of 39 courses. The weighted absolute class gap fell from 4.93 to 1.70 pp, but grew in 5 courses.",
+  "answer": "On 16,235 held-out XuetangX learners, course context reduced Brier loss in 34 of 39 courses. The weighted absolute class gap fell from 4.93 to 1.70 pp. On 10,376 Open University learners, loss fell in 5 of nine groups. The interval for the UK average includes zero.",
   "metric": "Reduction in Brier loss per 1,000 learners",
   "unit": "",
   "digits": 3,
@@ -38,9 +38,9 @@
       ]
     ]
   ],
-  "method": "Keep the first active course per learner and use only days 0–27. Refit the Open University rule on a public XuetangX split. Shrink course-specific rates toward the overall active-day rates. The preset weight is 25. Resample entire courses for the intervals.",
-  "boundary": "The outcome is later inactivity, not a failing grade. Classes are shared between folds, learners are separate. This retrospective split cannot test a live intervention.",
-  "source": "XuetangX · KDD Cup 2015 public training extract",
+  "method": "On each platform, take one course per learner, count activity on days 0–27 and predict no activity on days 30–39. Shrink course estimates toward each activity band’s rate with weight 25. Refit locally. Compare the XuetangX split with a 2013 to 2014 Open University replay.",
+  "boundary": "Inactivity refers to each platform’s recorded events. We compare people within each platform. The nine Open University groups span two intakes. These data cannot establish effects on grades or on participants in this studio.",
+  "source": "XuetangX (KDD Cup 2015) and Open University (OULAD)",
   "sourceUrl": "https://github.com/noonlay/MOOCdata/tree/fe4644fa2d592970ad319a0fd59d81ca7278a999",
   "details": {
     "sample": {
@@ -630,6 +630,230 @@
           0.045977,
           0.02381
         ]
+      }
+    },
+    "aligned_ou": {
+      "pairs": [
+        "AAA-J",
+        "BBB-B",
+        "BBB-J",
+        "DDD-B",
+        "DDD-J",
+        "EEE-J",
+        "FFF-B",
+        "FFF-J",
+        "GGG-J"
+      ],
+      "strengths": {
+        "5": {
+          "train": 11564,
+          "test": 10376,
+          "events": 1881,
+          "brier": [
+            0.1201408,
+            0.1192138
+          ],
+          "gain": 0.9269311,
+          "gain_ci": [
+            -0.410617,
+            2.760223
+          ],
+          "unweighted_gain": 0.698709,
+          "abs_course_gap_pp": [
+            3.1480422,
+            2.0402212
+          ],
+          "change_abs_pp": -1.107821,
+          "change_ci": [
+            -2.527266,
+            0.162433
+          ],
+          "better_loss": 5,
+          "larger_gap": 4,
+          "opposite": 0,
+          "bands_pooled": [
+            0.417116,
+            0.087672,
+            0.019927,
+            0.003012
+          ]
+        },
+        "25": {
+          "train": 11564,
+          "test": 10376,
+          "events": 1881,
+          "brier": [
+            0.1201408,
+            0.1191223
+          ],
+          "gain": 1.0184886,
+          "gain_ci": [
+            -0.314916,
+            2.936848
+          ],
+          "unweighted_gain": 0.888006,
+          "abs_course_gap_pp": [
+            3.1480422,
+            1.9711358
+          ],
+          "change_abs_pp": -1.1769064,
+          "change_ci": [
+            -2.685297,
+            0.085615
+          ],
+          "better_loss": 5,
+          "larger_gap": 3,
+          "opposite": 0,
+          "bands_pooled": [
+            0.417116,
+            0.087672,
+            0.019927,
+            0.003012
+          ],
+          "courses": [
+            {
+              "order": 1,
+              "test": 318,
+              "events": 44,
+              "baseline": 0.092183385,
+              "adjusted": 0.09415939,
+              "gain": -1.976005,
+              "signed_gap_pp": [
+                0.145952,
+                -2.21359
+              ]
+            },
+            {
+              "order": 2,
+              "test": 1180,
+              "events": 225,
+              "baseline": 0.136386391,
+              "adjusted": 0.137659274,
+              "gain": -1.272883,
+              "signed_gap_pp": [
+                5.682441,
+                6.44438
+              ]
+            },
+            {
+              "order": 3,
+              "test": 1768,
+              "events": 467,
+              "baseline": 0.168297832,
+              "adjusted": 0.167749882,
+              "gain": 0.54795,
+              "signed_gap_pp": [
+                2.432269,
+                0.801312
+              ]
+            },
+            {
+              "order": 4,
+              "test": 981,
+              "events": 188,
+              "baseline": 0.117950901,
+              "adjusted": 0.115409835,
+              "gain": 2.541066,
+              "signed_gap_pp": [
+                -3.990875,
+                -0.609346
+              ]
+            },
+            {
+              "order": 5,
+              "test": 1396,
+              "events": 186,
+              "baseline": 0.09373437,
+              "adjusted": 0.093607892,
+              "gain": 0.126478,
+              "signed_gap_pp": [
+                2.217284,
+                1.750547
+              ]
+            },
+            {
+              "order": 6,
+              "test": 1014,
+              "events": 97,
+              "baseline": 0.08267026,
+              "adjusted": 0.074331488,
+              "gain": 8.338772,
+              "signed_gap_pp": [
+                7.463206,
+                -0.866984
+              ]
+            },
+            {
+              "order": 7,
+              "test": 1232,
+              "events": 182,
+              "baseline": 0.096374018,
+              "adjusted": 0.096629673,
+              "gain": -0.255655,
+              "signed_gap_pp": [
+                -0.959749,
+                0.907422
+              ]
+            },
+            {
+              "order": 8,
+              "test": 1862,
+              "events": 284,
+              "baseline": 0.097561055,
+              "adjusted": 0.096788558,
+              "gain": 0.772497,
+              "signed_gap_pp": [
+                -2.758321,
+                -2.039172
+              ]
+            },
+            {
+              "order": 9,
+              "test": 625,
+              "events": 208,
+              "baseline": 0.204796455,
+              "adjusted": 0.205626619,
+              "gain": -0.830164,
+              "signed_gap_pp": [
+                -1.14507,
+                3.027136
+              ]
+            }
+          ]
+        },
+        "100": {
+          "train": 11564,
+          "test": 10376,
+          "events": 1881,
+          "brier": [
+            0.1201408,
+            0.1190075
+          ],
+          "gain": 1.1333023,
+          "gain_ci": [
+            -0.158398,
+            3.156992
+          ],
+          "unweighted_gain": 1.129611,
+          "abs_course_gap_pp": [
+            3.1480422,
+            1.9352743
+          ],
+          "change_abs_pp": -1.2127679,
+          "change_ci": [
+            -2.699811,
+            -0.081806
+          ],
+          "better_loss": 5,
+          "larger_gap": 3,
+          "opposite": 0,
+          "bands_pooled": [
+            0.417116,
+            0.087672,
+            0.019927,
+            0.003012
+          ]
+        }
       }
     }
   }
