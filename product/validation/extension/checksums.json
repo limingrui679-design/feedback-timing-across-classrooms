@@ -1,0 +1,10 @@
+{
+  "test/date.csv": "1d9805e0ac7cbfa444fcf5970257108b68c0e54940793d84f92574414ac4f332",
+  "test/enrollment_test.csv": "ed19cfc8ed4374f83cf14a32bbb007aeb3b34740fbc16d7a396e38b2f306e7d7",
+  "test/log_test.csv": "e32071acc34ff3ac9975b85ed29a2d2f1df72590aaedd7a5e2002daee57426b8",
+  "test/truth_test.csv": "070047d68ea8228f16d89f05e737fd147ec8376dfa5d2895e35126ad069dbf2a",
+  "train/date.csv": "1d9805e0ac7cbfa444fcf5970257108b68c0e54940793d84f92574414ac4f332",
+  "train/enrollment_train.csv": "2930b8d2aae22a8f7c1e99ebee4a7a2cc53c225ce5e3875d4dff4ae668d5d995",
+  "train/log_train.csv": "1b92c4cb878afefcb72ed158142874b40b908866bfcb93346a960a083000d206",
+  "train/truth_train.csv": "072a91f53753723a1c905236ab594800e9fad9c275f5ca9b7d3d1abfc1e13393"
+}

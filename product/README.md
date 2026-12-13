@@ -102,3 +102,15 @@ Use activity through day 27 to forecast withdrawal or failure. Fit on 2013 and t
 The records describe Open University cohorts. A better forecast does not measure the impact of tutoring or the exercises on this site.
 
 [Compare the results](https://business-reasoning.limingrui2.chatgpt.site/?replica=0.0) · [Reproduce the check](validation/replication/README.md) · [Aggregate results](validation/replication/results.json)
+
+## Does course context help on another learning platform?
+
+On 16,235 held-out XuetangX learners, course context reduced Brier loss in 34 of 39 courses. The weighted absolute class gap fell from 4.93 to 1.70 pp, but grew in 5 courses.
+
+Keep the first active course per learner and use only days 0–27. Refit the Open University rule on a public XuetangX split. Shrink course-specific rates toward the overall active-day rates. The preset weight is 25. Resample entire courses for the intervals.
+
+The outcome is later inactivity, not a failing grade. Classes are shared between folds, learners are separate. This retrospective split cannot test a live intervention.
+
+[Explore all 4 comparisons](https://business-reasoning.limingrui2.chatgpt.site/?test=0.0) · [Run the experiment](validation/extension/README.md) · [Inspect the results](validation/extension/results.json)
+
+Run `python3 product/validation/extension/views.py --check` from the repository root with Python 3.11+ to compare every chart with the checked results. Omit `--check` to rebuild the views.
