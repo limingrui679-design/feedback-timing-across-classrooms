@@ -1,0 +1,1576 @@
+{
+  "xuetang": {
+    "test": 38508,
+    "events": 31107,
+    "summary": {
+      "volume": {
+        "brier": 0.130233531,
+        "gain_per_1000_vs_volume": 0.0,
+        "signed_gap_pp": 0.487551908,
+        "mean_abs_course_gap_pp": 4.496863396
+      },
+      "recency": {
+        "brier": 0.128199976,
+        "gain_per_1000_vs_volume": 2.033555831,
+        "signed_gap_pp": 0.525632092,
+        "mean_abs_course_gap_pp": 4.55188916
+      },
+      "day": {
+        "brier": 0.12437729,
+        "gain_per_1000_vs_volume": 5.856241701,
+        "signed_gap_pp": -0.016409389,
+        "mean_abs_course_gap_pp": 4.420419459
+      },
+      "joint": {
+        "brier": 0.116005723,
+        "gain_per_1000_vs_volume": 14.227808408,
+        "signed_gap_pp": 1.143245775,
+        "mean_abs_course_gap_pp": 4.020104061
+      },
+      "foreign": {
+        "brier": 0.202953281,
+        "gain_per_1000_vs_volume": -72.719749721,
+        "signed_gap_pp": -26.811582884,
+        "mean_abs_course_gap_pp": 26.811582884
+      },
+      "foreign_shifted": {
+        "brier": 0.140277125,
+        "gain_per_1000_vs_volume": -10.043593532,
+        "signed_gap_pp": 11.641600162,
+        "mean_abs_course_gap_pp": 11.641600162
+      }
+    },
+    "joint_vs": {
+      "volume": {
+        "gain_per_1000": 14.227808408,
+        "equal_course_gain_per_1000": 10.369699415,
+        "lower_loss": 24,
+        "ties": 0,
+        "smaller_gap": 17
+      },
+      "recency": {
+        "gain_per_1000": 12.194252576,
+        "equal_course_gain_per_1000": 12.915889598,
+        "lower_loss": 26,
+        "ties": 0,
+        "smaller_gap": 18
+      },
+      "day": {
+        "gain_per_1000": 8.371566707,
+        "equal_course_gain_per_1000": 10.231068874,
+        "lower_loss": 24,
+        "ties": 0,
+        "smaller_gap": 17
+      }
+    },
+    "cohorts": [
+      {
+        "course": "X14",
+        "start": "2014-05-13",
+        "n": 3297,
+        "events": 2785,
+        "brier": {
+          "volume": 0.100368441,
+          "recency": 0.108718286,
+          "day": 0.10555158,
+          "joint": 0.092216449,
+          "foreign": 0.172626093,
+          "foreign_shifted": 0.111024797
+        },
+        "signed_gap_pp": {
+          "volume": -3.511073286,
+          "recency": 0.778829745,
+          "day": 0.648302736,
+          "joint": 0.032938334,
+          "foreign": -25.803028606,
+          "foreign_shifted": 9.04072778
+        }
+      },
+      {
+        "course": "X15",
+        "start": "2014-05-19",
+        "n": 453,
+        "events": 419,
+        "brier": {
+          "volume": 0.064973258,
+          "recency": 0.069778377,
+          "day": 0.068324581,
+          "joint": 0.059054439,
+          "foreign": 0.177029591,
+          "foreign_shifted": 0.055244447
+        },
+        "signed_gap_pp": {
+          "volume": -9.46232945,
+          "recency": -6.599829107,
+          "day": -6.753071316,
+          "joint": -5.980130176,
+          "foreign": -31.022822297,
+          "foreign_shifted": 2.069450298
+        }
+      },
+      {
+        "course": "X16",
+        "start": "2014-05-19",
+        "n": 3121,
+        "events": 2614,
+        "brier": {
+          "volume": 0.1111743,
+          "recency": 0.116923876,
+          "day": 0.11008737,
+          "joint": 0.102708658,
+          "foreign": 0.197326823,
+          "foreign_shifted": 0.115320474
+        },
+        "signed_gap_pp": {
+          "volume": -3.091541919,
+          "recency": -1.512806965,
+          "day": -2.288935986,
+          "joint": -1.498980958,
+          "foreign": -27.449677562,
+          "foreign_shifted": 8.599099155
+        }
+      },
+      {
+        "course": "X17",
+        "start": "2014-05-20",
+        "n": 2625,
+        "events": 2103,
+        "brier": {
+          "volume": 0.137876522,
+          "recency": 0.141393436,
+          "day": 0.137035355,
+          "joint": 0.129100481,
+          "foreign": 0.202658304,
+          "foreign_shifted": 0.149618758
+        },
+        "signed_gap_pp": {
+          "volume": 0.482786788,
+          "recency": 1.988180245,
+          "day": 1.739349634,
+          "joint": 2.202692411,
+          "foreign": -23.869718917,
+          "foreign_shifted": 12.447963244
+        }
+      },
+      {
+        "course": "X18",
+        "start": "2014-05-25",
+        "n": 993,
+        "events": 752,
+        "brier": {
+          "volume": 0.154391464,
+          "recency": 0.154499048,
+          "day": 0.14790302,
+          "joint": 0.138105684,
+          "foreign": 0.223358479,
+          "foreign_shifted": 0.172241595
+        },
+        "signed_gap_pp": {
+          "volume": 4.483651288,
+          "recency": 2.221576761,
+          "day": 1.698242218,
+          "joint": 3.009887616,
+          "foreign": -26.297731683,
+          "foreign_shifted": 15.146004863
+        }
+      },
+      {
+        "course": "X19",
+        "start": "2014-05-25",
+        "n": 602,
+        "events": 532,
+        "brier": {
+          "volume": 0.094056521,
+          "recency": 0.10389157,
+          "day": 0.103065136,
+          "joint": 0.091106633,
+          "foreign": 0.212343194,
+          "foreign_shifted": 0.092696921
+        },
+        "signed_gap_pp": {
+          "volume": -5.050534318,
+          "recency": -5.067871881,
+          "day": -5.088625051,
+          "joint": -3.351594139,
+          "foreign": -30.896761402,
+          "foreign_shifted": 5.498680196
+        }
+      },
+      {
+        "course": "X20",
+        "start": "2014-05-25",
+        "n": 667,
+        "events": 543,
+        "brier": {
+          "volume": 0.138888191,
+          "recency": 0.141941418,
+          "day": 0.143223346,
+          "joint": 0.134885888,
+          "foreign": 0.204507565,
+          "foreign_shifted": 0.151926601
+        },
+        "signed_gap_pp": {
+          "volume": 1.452573377,
+          "recency": 2.77249236,
+          "day": 2.482142251,
+          "joint": 3.767195566,
+          "foreign": -22.747283237,
+          "foreign_shifted": 12.60643378
+        }
+      },
+      {
+        "course": "X21",
+        "start": "2014-05-25",
+        "n": 425,
+        "events": 338,
+        "brier": {
+          "volume": 0.136204553,
+          "recency": 0.148472498,
+          "day": 0.144488356,
+          "joint": 0.130183973,
+          "foreign": 0.206626552,
+          "foreign_shifted": 0.153622283
+        },
+        "signed_gap_pp": {
+          "volume": 1.812991077,
+          "recency": 2.092602355,
+          "day": 2.130338022,
+          "joint": 2.820953588,
+          "foreign": -24.131278962,
+          "foreign_shifted": 13.091133103
+        }
+      },
+      {
+        "course": "X22",
+        "start": "2014-05-26",
+        "n": 1546,
+        "events": 1349,
+        "brier": {
+          "volume": 0.098515646,
+          "recency": 0.102778513,
+          "day": 0.099582731,
+          "joint": 0.091018397,
+          "foreign": 0.207999785,
+          "foreign_shifted": 0.096951075
+        },
+        "signed_gap_pp": {
+          "volume": -4.40708395,
+          "recency": -4.366945532,
+          "day": -4.643733007,
+          "joint": -2.977984594,
+          "foreign": -30.932454129,
+          "foreign_shifted": 6.226746896
+        }
+      },
+      {
+        "course": "X23",
+        "start": "2014-05-26",
+        "n": 3071,
+        "events": 2354,
+        "brier": {
+          "volume": 0.150300049,
+          "recency": 0.141008545,
+          "day": 0.1405126,
+          "joint": 0.129470914,
+          "foreign": 0.190086984,
+          "foreign_shifted": 0.16680084
+        },
+        "signed_gap_pp": {
+          "volume": 3.98368585,
+          "recency": 4.25654841,
+          "day": 4.090850403,
+          "joint": 4.514244088,
+          "foreign": -22.982765062,
+          "foreign_shifted": 15.326963174
+        }
+      },
+      {
+        "course": "X24",
+        "start": "2014-05-26",
+        "n": 685,
+        "events": 607,
+        "brier": {
+          "volume": 0.086484089,
+          "recency": 0.097153473,
+          "day": 0.097426502,
+          "joint": 0.082517305,
+          "foreign": 0.205942785,
+          "foreign_shifted": 0.086794754
+        },
+        "signed_gap_pp": {
+          "volume": -5.905285811,
+          "recency": -5.265489008,
+          "day": -5.934332,
+          "joint": -4.103167479,
+          "foreign": -31.375382516,
+          "foreign_shifted": 5.104572287
+        }
+      },
+      {
+        "course": "X25",
+        "start": "2014-05-26",
+        "n": 1196,
+        "events": 688,
+        "brier": {
+          "volume": 0.232919424,
+          "recency": 0.184277723,
+          "day": 0.16235788,
+          "joint": 0.172659257,
+          "foreign": 0.139757764,
+          "foreign_shifted": 0.277930025
+        },
+        "signed_gap_pp": {
+          "volume": 18.315966081,
+          "recency": 18.391762986,
+          "day": 15.97773674,
+          "joint": 16.372302701,
+          "foreign": -11.009084399,
+          "foreign_shifted": 30.963430348
+        }
+      },
+      {
+        "course": "X26",
+        "start": "2014-05-28",
+        "n": 750,
+        "events": 655,
+        "brier": {
+          "volume": 0.10342657,
+          "recency": 0.106851918,
+          "day": 0.106939939,
+          "joint": 0.096980002,
+          "foreign": 0.224683281,
+          "foreign_shifted": 0.102290075
+        },
+        "signed_gap_pp": {
+          "volume": -3.430570095,
+          "recency": -5.182152689,
+          "day": -5.918849822,
+          "joint": -2.869743268,
+          "foreign": -32.409728307,
+          "foreign_shifted": 6.365909597
+        }
+      },
+      {
+        "course": "X27",
+        "start": "2014-05-28",
+        "n": 4031,
+        "events": 3108,
+        "brier": {
+          "volume": 0.164760236,
+          "recency": 0.149852947,
+          "day": 0.146125224,
+          "joint": 0.146230579,
+          "foreign": 0.202494392,
+          "foreign_shifted": 0.179470605
+        },
+        "signed_gap_pp": {
+          "volume": 5.709573151,
+          "recency": 4.531440605,
+          "day": 3.942202808,
+          "joint": 6.229826319,
+          "foreign": -22.410417568,
+          "foreign_shifted": 16.048074483
+        }
+      },
+      {
+        "course": "X28",
+        "start": "2014-05-28",
+        "n": 141,
+        "events": 128,
+        "brier": {
+          "volume": 0.09075631,
+          "recency": 0.098296251,
+          "day": 0.104542955,
+          "joint": 0.088018135,
+          "foreign": 0.249207561,
+          "foreign_shifted": 0.077860595
+        },
+        "signed_gap_pp": {
+          "volume": -7.963502833,
+          "recency": -8.677900938,
+          "day": -8.796879055,
+          "joint": -6.939232281,
+          "foreign": -36.114471541,
+          "foreign_shifted": 2.834909126
+        }
+      },
+      {
+        "course": "X29",
+        "start": "2014-05-29",
+        "n": 522,
+        "events": 430,
+        "brier": {
+          "volume": 0.118411488,
+          "recency": 0.12450084,
+          "day": 0.119928411,
+          "joint": 0.110838184,
+          "foreign": 0.218277536,
+          "foreign_shifted": 0.125878901
+        },
+        "signed_gap_pp": {
+          "volume": -2.165398404,
+          "recency": -1.797500425,
+          "day": -2.753459359,
+          "joint": -1.820437474,
+          "foreign": -30.265967024,
+          "foreign_shifted": 9.289926838
+        }
+      },
+      {
+        "course": "X30",
+        "start": "2014-05-29",
+        "n": 1770,
+        "events": 1501,
+        "brier": {
+          "volume": 0.108560267,
+          "recency": 0.11273477,
+          "day": 0.11117491,
+          "joint": 0.099116632,
+          "foreign": 0.207998024,
+          "foreign_shifted": 0.113648345
+        },
+        "signed_gap_pp": {
+          "volume": -2.350542406,
+          "recency": -2.445625002,
+          "day": -3.162155753,
+          "joint": -1.29628682,
+          "foreign": -29.673936305,
+          "foreign_shifted": 8.412622623
+        }
+      },
+      {
+        "course": "X31",
+        "start": "2014-05-29",
+        "n": 327,
+        "events": 275,
+        "brier": {
+          "volume": 0.116535793,
+          "recency": 0.118890437,
+          "day": 0.123029751,
+          "joint": 0.105541985,
+          "foreign": 0.214356859,
+          "foreign_shifted": 0.121077792
+        },
+        "signed_gap_pp": {
+          "volume": -1.405327781,
+          "recency": -3.243936681,
+          "day": -4.941041879,
+          "joint": -1.372835362,
+          "foreign": -30.356188261,
+          "foreign_shifted": 8.93586518
+        }
+      },
+      {
+        "course": "X32",
+        "start": "2014-05-29",
+        "n": 1060,
+        "events": 894,
+        "brier": {
+          "volume": 0.101506656,
+          "recency": 0.107269106,
+          "day": 0.102932662,
+          "joint": 0.089990667,
+          "foreign": 0.21735065,
+          "foreign_shifted": 0.107860031
+        },
+        "signed_gap_pp": {
+          "volume": -3.494859579,
+          "recency": -3.058471503,
+          "day": -3.303613111,
+          "joint": -2.94762407,
+          "foreign": -32.533931343,
+          "foreign_shifted": 7.823951775
+        }
+      },
+      {
+        "course": "X33",
+        "start": "2014-06-04",
+        "n": 3789,
+        "events": 3243,
+        "brier": {
+          "volume": 0.107224415,
+          "recency": 0.11451702,
+          "day": 0.113650842,
+          "joint": 0.099712099,
+          "foreign": 0.235411021,
+          "foreign_shifted": 0.108601808
+        },
+        "signed_gap_pp": {
+          "volume": -2.849445231,
+          "recency": -6.183901704,
+          "day": -6.691391216,
+          "joint": -3.985231235,
+          "foreign": -34.080670651,
+          "foreign_shifted": 6.940879311
+        }
+      },
+      {
+        "course": "X34",
+        "start": "2014-06-09",
+        "n": 251,
+        "events": 232,
+        "brier": {
+          "volume": 0.072266243,
+          "recency": 0.091960769,
+          "day": 0.092497374,
+          "joint": 0.074005605,
+          "foreign": 0.263772854,
+          "foreign_shifted": 0.06367619
+        },
+        "signed_gap_pp": {
+          "volume": -8.039663716,
+          "recency": -12.55101255,
+          "day": -12.572006919,
+          "joint": -9.371519856,
+          "foreign": -41.634968647,
+          "foreign_shifted": 0.91376197
+        }
+      },
+      {
+        "course": "X35",
+        "start": "2014-06-11",
+        "n": 540,
+        "events": 485,
+        "brier": {
+          "volume": 0.087061762,
+          "recency": 0.099049948,
+          "day": 0.094111583,
+          "joint": 0.085284525,
+          "foreign": 0.270758156,
+          "foreign_shifted": 0.083236459
+        },
+        "signed_gap_pp": {
+          "volume": -5.516905295,
+          "recency": -10.419422229,
+          "day": -9.508054466,
+          "joint": -7.324384301,
+          "foreign": -41.158192919,
+          "foreign_shifted": 3.10588963
+        }
+      },
+      {
+        "course": "X36",
+        "start": "2014-06-12",
+        "n": 5253,
+        "events": 3823,
+        "brier": {
+          "volume": 0.169531223,
+          "recency": 0.153742712,
+          "day": 0.147707985,
+          "joint": 0.142682603,
+          "foreign": 0.195684123,
+          "foreign_shifted": 0.189469727
+        },
+        "signed_gap_pp": {
+          "volume": 5.969137543,
+          "recency": 6.033988097,
+          "day": 5.003013833,
+          "joint": 5.381131133,
+          "foreign": -23.028331334,
+          "foreign_shifted": 17.85210583
+        }
+      },
+      {
+        "course": "X37",
+        "start": "2014-06-15",
+        "n": 204,
+        "events": 184,
+        "brier": {
+          "volume": 0.08753823,
+          "recency": 0.107007786,
+          "day": 0.110612595,
+          "joint": 0.090162491,
+          "foreign": 0.279343285,
+          "foreign_shifted": 0.084072688
+        },
+        "signed_gap_pp": {
+          "volume": -5.333431775,
+          "recency": -11.636849569,
+          "day": -11.745591584,
+          "joint": -7.657058818,
+          "foreign": -40.639290031,
+          "foreign_shifted": 2.871385444
+        }
+      },
+      {
+        "course": "X38",
+        "start": "2014-06-19",
+        "n": 516,
+        "events": 428,
+        "brier": {
+          "volume": 0.11410879,
+          "recency": 0.112218725,
+          "day": 0.105322681,
+          "joint": 0.099557513,
+          "foreign": 0.206580579,
+          "foreign_shifted": 0.117786903
+        },
+        "signed_gap_pp": {
+          "volume": -2.556984949,
+          "recency": -1.642604423,
+          "day": -1.673412107,
+          "joint": -1.774406406,
+          "foreign": -29.691520237,
+          "foreign_shifted": 9.025104865
+        }
+      },
+      {
+        "course": "X39",
+        "start": "2014-07-03",
+        "n": 673,
+        "events": 637,
+        "brier": {
+          "volume": 0.060540283,
+          "recency": 0.066851678,
+          "day": 0.066640964,
+          "joint": 0.057619441,
+          "foreign": 0.19667835,
+          "foreign_shifted": 0.049078504
+        },
+        "signed_gap_pp": {
+          "volume": -9.559455253,
+          "recency": -9.34955394,
+          "day": -9.185224388,
+          "joint": -7.039360408,
+          "foreign": -34.096846679,
+          "foreign_shifted": 0.661140761
+        }
+      }
+    ],
+    "train": 26733,
+    "calendar": {
+      "outcomes_closed_by": "2014-02-26",
+      "first_possible_target_start": "2014-05-13",
+      "days_apart": 76
+    },
+    "train_events": 21483,
+    "foreign_train": 8612,
+    "foreign_calendar": {
+      "outcomes_closed_by": "2013-12-10",
+      "first_possible_target_start": "2014-05-13",
+      "days_apart": 154
+    },
+    "foreign_events": 1511
+  },
+  "xuetang_delete_start": {
+    "training": {
+      "2013-10-27": {
+        "volume": 14.28615285,
+        "recency": 12.233334485,
+        "day": 8.458863373
+      },
+      "2013-10-30": {
+        "volume": 14.16546669,
+        "recency": 12.163744128,
+        "day": 8.358425214
+      },
+      "2013-11-01": {
+        "volume": 14.234130286,
+        "recency": 12.211159776,
+        "day": 8.432917761
+      },
+      "2013-11-11": {
+        "volume": 13.224836496,
+        "recency": 12.526296752,
+        "day": 8.156864592
+      },
+      "2013-11-25": {
+        "volume": 14.301513862,
+        "recency": 12.261050547,
+        "day": 8.483628645
+      },
+      "2013-11-26": {
+        "volume": 14.192270612,
+        "recency": 12.168391196,
+        "day": 8.346824803
+      },
+      "2013-11-28": {
+        "volume": 14.256911539,
+        "recency": 12.223671874,
+        "day": 8.424778473
+      },
+      "2013-12-02": {
+        "volume": 14.283080684,
+        "recency": 12.230984271,
+        "day": 8.444217253
+      },
+      "2013-12-11": {
+        "volume": 14.455117354,
+        "recency": 12.528137652,
+        "day": 8.902215799
+      },
+      "2013-12-12": {
+        "volume": 14.245566056,
+        "recency": 12.211049349,
+        "day": 8.415277781
+      },
+      "2013-12-17": {
+        "volume": 14.283620115,
+        "recency": 12.234464814,
+        "day": 8.465401969
+      },
+      "2014-01-17": {
+        "volume": 14.287685,
+        "recency": 12.258109913,
+        "day": 8.510140648
+      }
+    },
+    "test": {
+      "2014-05-13": {
+        "volume": 14.796720567,
+        "recency": 11.790909653,
+        "day": 7.906800773
+      },
+      "2014-05-19": {
+        "volume": 14.850345007,
+        "recency": 12.032765801,
+        "day": 8.448616201
+      },
+      "2014-05-20": {
+        "volume": 14.626629305,
+        "recency": 12.187032101,
+        "day": 8.403512749
+      },
+      "2014-05-25": {
+        "volume": 14.648070995,
+        "recency": 12.091300463,
+        "day": 8.202006355
+      },
+      "2014-05-26": {
+        "volume": 12.41921333,
+        "recency": 12.247473023,
+        "day": 8.663869387
+      },
+      "2014-05-28": {
+        "volume": 13.933495805,
+        "recency": 13.28295602,
+        "day": 9.319270652
+      },
+      "2014-05-29": {
+        "volume": 14.683568995,
+        "recency": 11.934312785,
+        "day": 7.948750372
+      },
+      "2014-06-04": {
+        "volume": 14.960692432,
+        "recency": 11.909341668,
+        "day": 7.764002252
+      },
+      "2014-06-09": {
+        "volume": 14.332567268,
+        "recency": 12.156455866,
+        "day": 8.305169165
+      },
+      "2014-06-11": {
+        "volume": 14.404886699,
+        "recency": 12.171906605,
+        "day": 8.365088493
+      },
+      "2014-06-12": {
+        "volume": 12.234209872,
+        "recency": 12.373403366,
+        "day": 8.900134168
+      },
+      "2014-06-15": {
+        "volume": 14.317559406,
+        "recency": 12.16948199,
+        "day": 8.30723866
+      },
+      "2014-06-19": {
+        "volume": 14.223415117,
+        "recency": 12.187910418,
+        "day": 8.406966315
+      },
+      "2014-07-03": {
+        "volume": 14.428934037,
+        "recency": 12.246940195,
+        "day": 8.360005431
+      }
+    }
+  },
+  "ou_new_module": {
+    "test": 1738,
+    "events": 301,
+    "summary": {
+      "volume": {
+        "brier": 0.129855056,
+        "gain_per_1000_vs_volume": 0.0,
+        "signed_gap_pp": 3.023919088,
+        "mean_abs_course_gap_pp": 3.023919088
+      },
+      "recency": {
+        "brier": 0.104733054,
+        "gain_per_1000_vs_volume": 25.122001943,
+        "signed_gap_pp": 1.53607376,
+        "mean_abs_course_gap_pp": 2.032128476
+      },
+      "day": {
+        "brier": 0.102899722,
+        "gain_per_1000_vs_volume": 26.955333851,
+        "signed_gap_pp": 2.03977148,
+        "mean_abs_course_gap_pp": 2.206564513
+      },
+      "joint": {
+        "brier": 0.105662897,
+        "gain_per_1000_vs_volume": 24.192159383,
+        "signed_gap_pp": 2.64756793,
+        "mean_abs_course_gap_pp": 2.64756793
+      }
+    },
+    "joint_vs": {
+      "volume": {
+        "gain_per_1000": 24.192159383,
+        "equal_course_gain_per_1000": 24.215149706,
+        "lower_loss": 2,
+        "ties": 0,
+        "smaller_gap": 2
+      },
+      "recency": {
+        "gain_per_1000": -0.92984256,
+        "equal_course_gain_per_1000": -0.690044168,
+        "lower_loss": 1,
+        "ties": 0,
+        "smaller_gap": 1
+      },
+      "day": {
+        "gain_per_1000": -2.763174468,
+        "equal_course_gain_per_1000": -2.744020609,
+        "lower_loss": 0,
+        "ties": 0,
+        "smaller_gap": 0
+      }
+    },
+    "cohorts": [
+      {
+        "course": "CCC",
+        "start": "2014B",
+        "n": 749,
+        "events": 148,
+        "brier": {
+          "volume": 0.139098542,
+          "recency": 0.1157634,
+          "day": 0.112111589,
+          "joint": 0.114716904
+        },
+        "signed_gap_pp": {
+          "volume": 0.37526675,
+          "recency": -0.575529437,
+          "day": -0.193515549,
+          "joint": 0.285417747
+        }
+      },
+      {
+        "course": "CCC",
+        "start": "2014J",
+        "n": 989,
+        "events": 153,
+        "brier": {
+          "volume": 0.122854681,
+          "recency": 0.096379436,
+          "day": 0.095923293,
+          "joint": 0.09880602
+        },
+        "signed_gap_pp": {
+          "volume": 5.029824651,
+          "recency": 3.135255554,
+          "day": 3.731108168,
+          "joint": 4.436496633
+        }
+      }
+    ],
+    "train": 8612,
+    "calendar": {
+      "outcomes_closed_by": "2013-12-10",
+      "first_possible_target_start": "2014-02-01",
+      "days_apart": 53
+    },
+    "train_events": 1511
+  },
+  "ou_october_only": {
+    "test": 989,
+    "events": 153,
+    "summary": {
+      "volume": {
+        "brier": 0.122854681,
+        "gain_per_1000_vs_volume": 0.0,
+        "signed_gap_pp": 5.029824651,
+        "mean_abs_course_gap_pp": 5.029824651
+      },
+      "recency": {
+        "brier": 0.096379436,
+        "gain_per_1000_vs_volume": 26.475245643,
+        "signed_gap_pp": 3.135255554,
+        "mean_abs_course_gap_pp": 3.135255554
+      },
+      "day": {
+        "brier": 0.095923293,
+        "gain_per_1000_vs_volume": 26.931387917,
+        "signed_gap_pp": 3.731108168,
+        "mean_abs_course_gap_pp": 3.731108168
+      },
+      "joint": {
+        "brier": 0.09880602,
+        "gain_per_1000_vs_volume": 24.048661451,
+        "signed_gap_pp": 4.436496633,
+        "mean_abs_course_gap_pp": 4.436496633
+      },
+      "foreign": {
+        "brier": 0.208726334,
+        "gain_per_1000_vs_volume": -85.871653074,
+        "signed_gap_pp": 26.700536495,
+        "mean_abs_course_gap_pp": 26.700536495
+      },
+      "foreign_shifted": {
+        "brier": 0.104230073,
+        "gain_per_1000_vs_volume": 18.624608383,
+        "signed_gap_pp": -6.516291366,
+        "mean_abs_course_gap_pp": 6.516291366
+      }
+    },
+    "joint_vs": {
+      "volume": {
+        "gain_per_1000": 24.048661451,
+        "equal_course_gain_per_1000": 24.048661451,
+        "lower_loss": 1,
+        "ties": 0,
+        "smaller_gap": 1
+      },
+      "recency": {
+        "gain_per_1000": -2.426584192,
+        "equal_course_gain_per_1000": -2.426584192,
+        "lower_loss": 0,
+        "ties": 0,
+        "smaller_gap": 0
+      },
+      "day": {
+        "gain_per_1000": -2.882726466,
+        "equal_course_gain_per_1000": -2.882726466,
+        "lower_loss": 0,
+        "ties": 0,
+        "smaller_gap": 0
+      }
+    },
+    "cohorts": [
+      {
+        "course": "CCC",
+        "start": "2014J",
+        "n": 989,
+        "events": 153,
+        "brier": {
+          "volume": 0.122854681,
+          "recency": 0.096379436,
+          "day": 0.095923293,
+          "joint": 0.09880602,
+          "foreign": 0.208726334,
+          "foreign_shifted": 0.104230073
+        },
+        "signed_gap_pp": {
+          "volume": 5.029824651,
+          "recency": 3.135255554,
+          "day": 3.731108168,
+          "joint": 4.436496633,
+          "foreign": 26.700536495,
+          "foreign_shifted": -6.516291366
+        }
+      }
+    ],
+    "train": 8612,
+    "calendar": {
+      "outcomes_closed_by": "2013-12-10",
+      "first_possible_target_start": "2014-10-01",
+      "days_apart": 295
+    },
+    "train_events": 1511,
+    "foreign_train": 26733,
+    "foreign_calendar": {
+      "outcomes_closed_by": "2014-02-26",
+      "first_possible_target_start": "2014-10-01",
+      "days_apart": 217
+    },
+    "foreign_events": 21483
+  },
+  "ou_exclude_prior_module": {
+    "AAA": {
+      "test": 253,
+      "events": 31,
+      "summary": {
+        "volume": {
+          "brier": 0.082894454,
+          "gain_per_1000_vs_volume": 0.0,
+          "signed_gap_pp": 1.11375126,
+          "mean_abs_course_gap_pp": 1.11375126
+        },
+        "recency": {
+          "brier": 0.098843198,
+          "gain_per_1000_vs_volume": -15.948744126,
+          "signed_gap_pp": 3.732379718,
+          "mean_abs_course_gap_pp": 3.732379718
+        },
+        "day": {
+          "brier": 0.091098314,
+          "gain_per_1000_vs_volume": -8.203860108,
+          "signed_gap_pp": 2.258434549,
+          "mean_abs_course_gap_pp": 2.258434549
+        },
+        "joint": {
+          "brier": 0.087079718,
+          "gain_per_1000_vs_volume": -4.185263493,
+          "signed_gap_pp": 1.126602539,
+          "mean_abs_course_gap_pp": 1.126602539
+        }
+      },
+      "joint_vs": {
+        "volume": {
+          "gain_per_1000": -4.185263493,
+          "equal_course_gain_per_1000": -4.185263493,
+          "lower_loss": 0,
+          "ties": 0,
+          "smaller_gap": 0
+        },
+        "recency": {
+          "gain_per_1000": 11.763480633,
+          "equal_course_gain_per_1000": 11.763480633,
+          "lower_loss": 1,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "day": {
+          "gain_per_1000": 4.018596615,
+          "equal_course_gain_per_1000": 4.018596615,
+          "lower_loss": 1,
+          "ties": 0,
+          "smaller_gap": 1
+        }
+      },
+      "cohorts": [
+        {
+          "course": "AAA",
+          "start": "2014J",
+          "n": 253,
+          "events": 31,
+          "brier": {
+            "volume": 0.082894454,
+            "recency": 0.098843198,
+            "day": 0.091098314,
+            "joint": 0.087079718
+          },
+          "signed_gap_pp": {
+            "volume": 1.11375126,
+            "recency": 3.732379718,
+            "day": 2.258434549,
+            "joint": 1.126602539
+          }
+        }
+      ],
+      "train": 8280,
+      "calendar": {
+        "outcomes_closed_by": "2013-12-10",
+        "first_possible_target_start": "2014-10-01",
+        "days_apart": 295
+      },
+      "train_events": 1480
+    },
+    "BBB": {
+      "test": 2231,
+      "events": 518,
+      "summary": {
+        "volume": {
+          "brier": 0.154707549,
+          "gain_per_1000_vs_volume": 0.0,
+          "signed_gap_pp": 3.974464539,
+          "mean_abs_course_gap_pp": 3.974464539
+        },
+        "recency": {
+          "brier": 0.161462269,
+          "gain_per_1000_vs_volume": -6.754719621,
+          "signed_gap_pp": -1.047553954,
+          "mean_abs_course_gap_pp": 5.236119565
+        },
+        "day": {
+          "brier": 0.160956979,
+          "gain_per_1000_vs_volume": -6.249430419,
+          "signed_gap_pp": 0.862056575,
+          "mean_abs_course_gap_pp": 4.653403928
+        },
+        "joint": {
+          "brier": 0.150254216,
+          "gain_per_1000_vs_volume": 4.453333431,
+          "signed_gap_pp": 3.777319112,
+          "mean_abs_course_gap_pp": 3.777319112
+        }
+      },
+      "joint_vs": {
+        "volume": {
+          "gain_per_1000": 4.453333431,
+          "equal_course_gain_per_1000": 3.379209662,
+          "lower_loss": 1,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "recency": {
+          "gain_per_1000": 11.208053052,
+          "equal_course_gain_per_1000": 10.211570595,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "day": {
+          "gain_per_1000": 10.70276385,
+          "equal_course_gain_per_1000": 10.083372027,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        }
+      },
+      "cohorts": [
+        {
+          "course": "BBB",
+          "start": "2014B",
+          "n": 935,
+          "events": 179,
+          "brier": {
+            "volume": 0.138317621,
+            "recency": 0.14562981,
+            "day": 0.147832052,
+            "joint": 0.141576556
+          },
+          "signed_gap_pp": {
+            "volume": 6.081803556,
+            "recency": 4.997160363,
+            "day": 6.58020983,
+            "joint": 8.225088485
+          }
+        },
+        {
+          "course": "BBB",
+          "start": "2014J",
+          "n": 1296,
+          "events": 339,
+          "brier": {
+            "volume": 0.166532072,
+            "recency": 0.172884606,
+            "day": 0.170425966,
+            "joint": 0.156514718
+          },
+          "signed_gap_pp": {
+            "volume": 2.454123505,
+            "recency": -5.408516829,
+            "day": -3.26330862,
+            "joint": 0.568473151
+          }
+        }
+      ],
+      "train": 6425,
+      "calendar": {
+        "outcomes_closed_by": "2013-12-10",
+        "first_possible_target_start": "2014-02-01",
+        "days_apart": 53
+      },
+      "train_events": 1037
+    },
+    "DDD": {
+      "test": 1654,
+      "events": 256,
+      "summary": {
+        "volume": {
+          "brier": 0.103710773,
+          "gain_per_1000_vs_volume": 0.0,
+          "signed_gap_pp": -0.438063095,
+          "mean_abs_course_gap_pp": 3.205912872
+        },
+        "recency": {
+          "brier": 0.085583054,
+          "gain_per_1000_vs_volume": 18.127718191,
+          "signed_gap_pp": 0.081405468,
+          "mean_abs_course_gap_pp": 3.870807379
+        },
+        "day": {
+          "brier": 0.083408396,
+          "gain_per_1000_vs_volume": 20.30237676,
+          "signed_gap_pp": -0.720372897,
+          "mean_abs_course_gap_pp": 3.550174715
+        },
+        "joint": {
+          "brier": 0.081097523,
+          "gain_per_1000_vs_volume": 22.613249563,
+          "signed_gap_pp": -0.580651512,
+          "mean_abs_course_gap_pp": 3.631616102
+        }
+      },
+      "joint_vs": {
+        "volume": {
+          "gain_per_1000": 22.613249563,
+          "equal_course_gain_per_1000": 21.881937186,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 0
+        },
+        "recency": {
+          "gain_per_1000": 4.485531372,
+          "equal_course_gain_per_1000": 5.569246226,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "day": {
+          "gain_per_1000": 2.310872803,
+          "equal_course_gain_per_1000": 2.406653192,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        }
+      },
+      "cohorts": [
+        {
+          "course": "DDD",
+          "start": "2014B",
+          "n": 602,
+          "events": 117,
+          "brier": {
+            "volume": 0.120299747,
+            "recency": 0.11065829,
+            "day": 0.103864489,
+            "joint": 0.101105789
+          },
+          "signed_gap_pp": {
+            "volume": -5.005927117,
+            "recency": -5.205706611,
+            "day": -5.866682517,
+            "joint": -5.786620127
+          }
+        },
+        {
+          "course": "DDD",
+          "start": "2014J",
+          "n": 1052,
+          "events": 139,
+          "brier": {
+            "volume": 0.094217842,
+            "recency": 0.071233918,
+            "day": 0.071702533,
+            "joint": 0.069647926
+          },
+          "signed_gap_pp": {
+            "volume": 2.175866697,
+            "recency": 3.106920176,
+            "day": 2.22456854,
+            "joint": 2.398429388
+          }
+        }
+      ],
+      "train": 6361,
+      "calendar": {
+        "outcomes_closed_by": "2013-12-10",
+        "first_possible_target_start": "2014-02-01",
+        "days_apart": 53
+      },
+      "train_events": 1130
+    },
+    "EEE": {
+      "test": 663,
+      "events": 60,
+      "summary": {
+        "volume": {
+          "brier": 0.080958038,
+          "gain_per_1000_vs_volume": 0.0,
+          "signed_gap_pp": 7.910969619,
+          "mean_abs_course_gap_pp": 7.910969619
+        },
+        "recency": {
+          "brier": 0.05569846,
+          "gain_per_1000_vs_volume": 25.259578106,
+          "signed_gap_pp": 8.262437991,
+          "mean_abs_course_gap_pp": 8.262437991
+        },
+        "day": {
+          "brier": 0.059656176,
+          "gain_per_1000_vs_volume": 21.301862123,
+          "signed_gap_pp": 8.507848856,
+          "mean_abs_course_gap_pp": 8.507848856
+        },
+        "joint": {
+          "brier": 0.059355104,
+          "gain_per_1000_vs_volume": 21.602934062,
+          "signed_gap_pp": 7.756463812,
+          "mean_abs_course_gap_pp": 7.756463812
+        }
+      },
+      "joint_vs": {
+        "volume": {
+          "gain_per_1000": 21.602934062,
+          "equal_course_gain_per_1000": 20.758141453,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "recency": {
+          "gain_per_1000": -3.656644044,
+          "equal_course_gain_per_1000": -4.517163688,
+          "lower_loss": 0,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "day": {
+          "gain_per_1000": 0.301071939,
+          "equal_course_gain_per_1000": -0.197770895,
+          "lower_loss": 1,
+          "ties": 0,
+          "smaller_gap": 1
+        }
+      },
+      "cohorts": [
+        {
+          "course": "EEE",
+          "start": "2014B",
+          "n": 192,
+          "events": 15,
+          "brier": {
+            "volume": 0.080711595,
+            "recency": 0.055398917,
+            "day": 0.060577778,
+            "joint": 0.061960971
+          },
+          "signed_gap_pp": {
+            "volume": 10.628528388,
+            "recency": 10.71647309,
+            "day": 10.168269755,
+            "joint": 10.824555686
+          }
+        },
+        {
+          "course": "EEE",
+          "start": "2014J",
+          "n": 471,
+          "events": 45,
+          "brier": {
+            "volume": 0.081058499,
+            "recency": 0.055820567,
+            "day": 0.059280491,
+            "joint": 0.058292839
+          },
+          "signed_gap_pp": {
+            "volume": 6.803174962,
+            "recency": 7.262066996,
+            "day": 7.830989381,
+            "joint": 6.505776678
+          }
+        }
+      ],
+      "train": 7896,
+      "calendar": {
+        "outcomes_closed_by": "2013-12-10",
+        "first_possible_target_start": "2014-02-01",
+        "days_apart": 53
+      },
+      "train_events": 1453
+    },
+    "FFF": {
+      "test": 1975,
+      "events": 288,
+      "summary": {
+        "volume": {
+          "brier": 0.092818984,
+          "gain_per_1000_vs_volume": 0.0,
+          "signed_gap_pp": -2.129374019,
+          "mean_abs_course_gap_pp": 2.129374019
+        },
+        "recency": {
+          "brier": 0.091229527,
+          "gain_per_1000_vs_volume": 1.589456415,
+          "signed_gap_pp": 0.549333341,
+          "mean_abs_course_gap_pp": 0.655414185
+        },
+        "day": {
+          "brier": 0.084181025,
+          "gain_per_1000_vs_volume": 8.637958716,
+          "signed_gap_pp": 0.069808623,
+          "mean_abs_course_gap_pp": 0.47980945
+        },
+        "joint": {
+          "brier": 0.080020778,
+          "gain_per_1000_vs_volume": 12.798205596,
+          "signed_gap_pp": -2.439489642,
+          "mean_abs_course_gap_pp": 2.439489642
+        }
+      },
+      "joint_vs": {
+        "volume": {
+          "gain_per_1000": 12.798205596,
+          "equal_course_gain_per_1000": 12.281641978,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "recency": {
+          "gain_per_1000": 11.208749181,
+          "equal_course_gain_per_1000": 11.347495483,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 0
+        },
+        "day": {
+          "gain_per_1000": 4.160246879,
+          "equal_course_gain_per_1000": 4.626895513,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 0
+        }
+      },
+      "cohorts": [
+        {
+          "course": "FFF",
+          "start": "2014B",
+          "n": 748,
+          "events": 115,
+          "brier": {
+            "volume": 0.097638907,
+            "recency": 0.099406717,
+            "day": 0.094038115,
+            "joint": 0.087487147
+          },
+          "signed_gap_pp": {
+            "volume": -1.311484487,
+            "recency": -0.140046569,
+            "day": -0.54127783,
+            "joint": -2.189295942
+          }
+        },
+        {
+          "course": "FFF",
+          "start": "2014J",
+          "n": 1227,
+          "events": 173,
+          "brier": {
+            "volume": 0.089880676,
+            "recency": 0.086244574,
+            "day": 0.078171975,
+            "joint": 0.075469153
+          },
+          "signed_gap_pp": {
+            "volume": -2.627973342,
+            "recency": 0.96959102,
+            "day": 0.442337284,
+            "joint": -2.592011962
+          }
+        }
+      ],
+      "train": 6055,
+      "calendar": {
+        "outcomes_closed_by": "2013-12-10",
+        "first_possible_target_start": "2014-02-01",
+        "days_apart": 53
+      },
+      "train_events": 1171
+    },
+    "GGG": {
+      "test": 652,
+      "events": 231,
+      "summary": {
+        "volume": {
+          "brier": 0.209590539,
+          "gain_per_1000_vs_volume": 0.0,
+          "signed_gap_pp": -2.798778966,
+          "mean_abs_course_gap_pp": 3.294360031
+        },
+        "recency": {
+          "brier": 0.244495993,
+          "gain_per_1000_vs_volume": -34.905453672,
+          "signed_gap_pp": -4.274128428,
+          "mean_abs_course_gap_pp": 4.274128428
+        },
+        "day": {
+          "brier": 0.231945097,
+          "gain_per_1000_vs_volume": -22.354558563,
+          "signed_gap_pp": -1.138846004,
+          "mean_abs_course_gap_pp": 2.655688346
+        },
+        "joint": {
+          "brier": 0.222464292,
+          "gain_per_1000_vs_volume": -12.873752897,
+          "signed_gap_pp": 1.703360362,
+          "mean_abs_course_gap_pp": 2.323739734
+        }
+      },
+      "joint_vs": {
+        "volume": {
+          "gain_per_1000": -12.873752897,
+          "equal_course_gain_per_1000": -12.839352859,
+          "lower_loss": 0,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "recency": {
+          "gain_per_1000": 22.031700775,
+          "equal_course_gain_per_1000": 21.981369419,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        },
+        "day": {
+          "gain_per_1000": 9.480805666,
+          "equal_course_gain_per_1000": 9.462020933,
+          "lower_loss": 2,
+          "ties": 0,
+          "smaller_gap": 1
+        }
+      },
+      "cohorts": [
+        {
+          "course": "GGG",
+          "start": "2014B",
+          "n": 328,
+          "events": 130,
+          "brier": {
+            "volume": 0.216981846,
+            "recency": 0.265613785,
+            "day": 0.247952337,
+            "joint": 0.235428405
+          },
+          "signed_gap_pp": {
+            "volume": -6.055985711,
+            "recency": -6.596029378,
+            "day": -3.771396945,
+            "joint": -0.616596571
+          }
+        },
+        {
+          "course": "GGG",
+          "start": "2014J",
+          "n": 324,
+          "events": 101,
+          "brier": {
+            "volume": 0.202107981,
+            "recency": 0.223117486,
+            "day": 0.215740237,
+            "joint": 0.209340128
+          },
+          "signed_gap_pp": {
+            "volume": 0.498640208,
+            "recency": -1.923562033,
+            "day": 1.526205567,
+            "joint": 4.051958739
+          }
+        }
+      ],
+      "train": 8043,
+      "calendar": {
+        "outcomes_closed_by": "2013-12-10",
+        "first_possible_target_start": "2014-02-01",
+        "days_apart": 53
+      },
+      "train_events": 1284
+    }
+  },
+  "shrinkage_sensitivity": {
+    "XuetangX": {
+      "5": 12.278469688,
+      "25": 12.194252576,
+      "100": 11.830554131
+    },
+    "OU": {
+      "5": -1.272254705,
+      "25": -0.92984256,
+      "100": -0.218916686
+    }
+  }
+}

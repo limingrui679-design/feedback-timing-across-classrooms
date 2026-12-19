@@ -1,5 +1,7 @@
 # Evaluation design
 
+For the separate ten-day inactivity study, see the [future-course protocol](results/FORWARD.md). Its learner records, outcome and time boundaries are independent of the ManyClasses feedback analysis below.
+
 **Instructor decision.** Can outcomes from other campuses help anticipate the difference between immediate and delayed quiz feedback in a new class? Benchmark a neutral prediction, pooled means and feedback-format-specific predictions on classes from previously unseen institutions.
 
 ## Population and outcome

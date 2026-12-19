@@ -44,6 +44,12 @@ Each rotation assigns five campuses to estimate the center, seven to calibrate t
 
 This benchmark holds out one entire campus at a time. Inner campus-level validation chose full pooling over feedback formats in all 15 folds. Excluding both enrollments for the 13 students present in two courses kept zero first on absolute error. [Point forecasts](results/predictions.csv) · [Campus comparison](results/site-comparison.csv) · [Tuning](results/tuning.csv) · [Weighting and uncertainty](results/intervals.csv)
 
+## Separate study · Forecasting inactivity in a new course
+
+What if a course has no prior learner outcomes? On **38,508 later XuetangX learners**, combining active-day count with the last active week beat the exact last active day in 24 of 26 new courses. Brier loss fell from 0.1244 to 0.1160. In both intakes of the Open University's new module, the exact day won. The two platforms also differed enough that transferring probabilities directly produced average errors of about 27 percentage points in opposite directions.
+
+[See the time splits, course errors and cross-platform test](results/FORWARD.md) · [Rebuild the estimates](study/forward.py) · [Aggregate counts](data/forward.json)
+
 ## Data and reproduction
 
 Students experienced both feedback schedules on different material. The observed outcome is a within-student standardised assessment difference. Positive values favour immediate feedback. The five university systems in the original study contribute 15 campuses. [Authors' study](https://doi.org/10.1177/25152459211027575) · [OSF materials](https://osf.io/q84t7/) · [Data construction and terms](data/README.md)
