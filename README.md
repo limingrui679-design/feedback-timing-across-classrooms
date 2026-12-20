@@ -17,6 +17,12 @@ Can results from other campuses tell an instructor what to expect when returning
 
 **[Explore the campus forecasts →](https://limingrui679-design.github.io/feedback-timing-across-classrooms/)** · [Course-level data](data/classes.csv) · [Evaluation protocol](PROTOCOL.md)
 
+## Will the band cover all three new campuses?
+
+A 75% individual-campus band covered every class at all three test campuses in **46.7% of 360,360 assignments**. Reserving nine campuses for calibration and using the largest score brought that figure to 75%. Accounting for class size and number of courses reduced average width by 23% against constant bands at the same joint coverage. One campus still saw just 34.6% coverage.
+
+[Compare the 15 campuses](https://limingrui679-design.github.io/feedback-timing-across-classrooms/triples.html) · [Read the rank calculation and matched comparisons](results/TRIPLES.md)
+
 [![Paired campus-by-campus plot showing course outcomes and 75% prediction bands. Course calibration covered all courses in 9 campuses and campus calibration in 10.](results/campus-bands.png)](https://limingrui679-design.github.io/feedback-timing-across-classrooms/)
 
 [Test enrollment-scaled bands at the same target](https://limingrui679-design.github.io/feedback-timing-across-classrooms/size-scale.html) · [31 paired partitions](results/ENROLLMENT.md)

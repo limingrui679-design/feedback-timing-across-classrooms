@@ -31,3 +31,7 @@ Report observed courses covered, campuses completely covered, and average width 
 ## Does course size explain forecast error?
 
 Fit a variance function on the training campuses alone by least squares of squared residuals against inverse course enrollment. Constrain intercept and slope to be nonnegative, using the least-squares solution on each feasible boundary when needed. Divide each calibration error by its fitted scale, then apply the finite-sample radius to the chosen calibration unit. Compare with constant-scale bands on identical campuses, centers, targets and held-out courses. Evaluate width, coverage, and mean interval score giving each held-out campus equal weight. A lower score rewards sharper calibrated intervals and charges misses in proportion to their size. Thirty alternative rotations reuse the same 15 campuses.
+
+## Covering three campuses at the same time
+
+[The group experiment](results/TRIPLES_PROTOCOL.md) enumerates every held-out trio, compares four calibration choices, and checks each test campus separately. See the [combinatorial check and observed widths](results/TRIPLES.md).

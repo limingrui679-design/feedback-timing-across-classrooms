@@ -27,3 +27,7 @@ python -m study.prepare --fetch
 ```
 
 An existing download can be verified offline by saving the source files outside this repository as `students.csv` and `classes.csv` and running `python -m study.prepare --raw-dir /path/to/source-files`. Add `--output /path/to/rebuilt-classes.csv` to either reconstruction command to save the verified aggregate. The distributed table contains counts, sums and course metadata. The repository's MIT license covers the analysis software. Credit the ManyClasses research team and its published release when reusing the source data.
+
+## Reported class sizes
+
+The [38 course sizes](sizes.csv) use the original class moderator file from Fyfe and colleagues, [OSF version 1](https://osf.io/tjkyr/). The value of `Class_Size` describes the class and can exceed the number with a measured outcome. The course and campus IDs match the two keys in `classes.csv`. To verify against the archived file use `python -m study.rosters`, or `python -m study.rosters --local /path/to/classes.csv` with the original OSF metadata. Pass `--write` to reconstruct the table.
