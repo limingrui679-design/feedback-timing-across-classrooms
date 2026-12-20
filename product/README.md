@@ -6,6 +6,14 @@ Change the unit of calibration from a course to a campus. Track both interval wi
 
 [![Feedback study · desktop screenshot](screens/desktop.png)](https://business-reasoning.limingrui2.chatgpt.site/#campus)
 
+## [Will every course be covered at three new campuses?](https://business-reasoning.limingrui2.chatgpt.site/?view=campus&site=11&design=0&subset=0#campus)
+
+The original split covered a single campus 75% of the time. The rate dropped to 46.7% for all three. Select campus 11 and compare two calibration ranks to see how much the pooled figure can hide.
+
+[![Interactive comparison](screens/decision.png)](https://business-reasoning.limingrui2.chatgpt.site/?view=campus&site=11&design=0&subset=0#campus)
+
+[Method, source records and replication](decisions/README.md)
+
 ## Try it
 
 At the 75% target and constant width, course calibration covers 28 of 38 courses and every course at 9 of 15 campuses in the displayed split. Campus calibration covers all courses at 10 campuses. Turn on enrollment scaling and inspect which campuses bring the total to 12.

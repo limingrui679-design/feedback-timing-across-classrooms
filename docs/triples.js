@@ -62,7 +62,7 @@ function plot() {
       return (
         '<button type="button" class="grid site" data-campus="' +
         s.site +
-        '" aria-label="Campus ' +
+        '" aria-description="Campus ' +
         s.site +
         ", covered " +
         pct(live) +

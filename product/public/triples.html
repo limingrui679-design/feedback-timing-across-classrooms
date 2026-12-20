@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%2341448e%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2213%22%20r%3D%228%22%20fill%3D%22%23d9dafa%22%2F%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%2219%22%20r%3D%228%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%2F%3E%3C%2Fsvg%3E">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>One campus or three? · Feedback Across Classrooms</title>
+    <link rel="stylesheet" href="triples.css" />
+    <script defer src="triples-data.js"></script>
+    <script defer src="triples.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to experiment</a>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="./#campus"
+          ><i aria-hidden="true"></i>Feedback study</a
+        ><a
+          href="https://github.com/limingrui679-design/feedback-timing-across-classrooms/tree/a403f449d736241b180687a69f51c4d9555a155c/results"
+          >Evidence ↗</a
+        >
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <section class="hero">
+        <div>
+          <p class="kicker">
+            ManyClasses 1 &nbsp; / &nbsp; 38 courses · 15 campuses
+          </p>
+          <h1>One campus or three?</h1>
+          <p>
+            Across all assignments of the 15 campuses, the original prediction
+            bands covered every course at
+            <strong>75% of individual test campuses.</strong> A coordinator
+            responsible for all three test campuses saw the same success just
+            <strong>46.7% of the time.</strong>
+          </p>
+        </div>
+        <div class="sample">
+          <strong>46.7%</strong>
+          <p>168,168 of 360,360 assignments covered all three test campuses.</p>
+        </div>
+      </section>
+      <section aria-labelledby="controls" class="paper">
+        <h2 id="controls">How many campuses should set the band?</h2>
+        <p>
+          Use some campuses to estimate the average difference between immediate
+          and delayed feedback. Use the calibration campuses to set the width of
+          the band. Reserve the final three for testing.
+        </p>
+        <div
+          id="designs"
+          role="group"
+          aria-label="Choose the split and calibration rank"
+        ></div>
+        <div class="options">
+          <label
+            >Width rule<select id="scale">
+              <option value="reported_count">
+                Reported size + course count
+              </option>
+              <option value="reported">Reported class size</option>
+              <option value="constant">Constant width</option>
+              <option value="enrollment">Analysed sample size</option>
+              <option value="roster">Sample size + course count</option>
+            </select></label
+          >
+          <label
+            >Population<select id="population">
+              <option value="all">All 2,081 enrolments</option>
+              <option value="single">2,055 single-course students</option>
+            </select></label
+          >
+        </div>
+        <div class="summary" id="summary" role="status"></div>
+        <p id="explain"></p>
+        <details>
+          <summary>Where do these percentages come from?</summary>
+          <p id="math"></p>
+          <p>
+            For each split, the score for one campus is its largest absolute
+            course error after scaling. The band uses the selected rank of these
+            scores on calibration campuses. The percentages average over all
+            possible assignments within these data. A change of scale can
+            redistribute coverage across campuses while keeping the overall
+            fraction unchanged.
+          </p>
+          <p>
+            Reported sizes come from course metadata. The date those sizes
+            became available is unknown. Analysed sample size counts students
+            with outcomes. Course count adjusts the scale for the number of
+            courses a campus must cover.
+          </p>
+        </details>
+      </section>
+      <section aria-labelledby="sites" class="paper">
+        <div class="barhead">
+          <h2 id="sites">Which campuses still miss?</h2>
+          <label
+            >Order<select id="order">
+              <option value="low">Least covered first</option>
+              <option value="id">Campus number</option>
+            </select></label
+          >
+        </div>
+        <p id="site-note"></p>
+        <div class="legend">
+          <span><i class="key"></i>Selected split</span
+          ><span><i class="tick"></i>Original split, same rule</span>
+        </div>
+        <div class="grid axis">
+          <span>Campus</span
+          ><span class="ticks"
+            ><span>0</span><span>25</span><span>50</span><span>75</span
+            ><span>100%</span></span
+          ><span>Covered</span>
+        </div>
+        <div id="bars"></div>
+        <p id="detail" role="status"></p>
+      </section>
+      <section class="reading">
+        <h2>Keep the same three campuses</h2>
+        <div>
+          <p id="matched"></p>
+          <p>
+            Changing the split reuses the same 15 campuses. The frequencies
+            describe this study. A forecast for another university would require
+            its campuses to be comparable to these.
+          </p>
+        </div>
+      </section>
+      <footer>
+        <a href="https://osf.io/q84t7/">Study data ↗</a
+        ><a href="https://doi.org/10.1177/25152459211027575">Original paper ↗</a
+        ><a
+          href="https://github.com/limingrui679-design/feedback-timing-across-classrooms/blob/a403f449d736241b180687a69f51c4d9555a155c/results/TRIPLES.md"
+          >Calculation ↗</a
+        ><a
+          href="https://github.com/limingrui679-design/feedback-timing-across-classrooms/blob/a403f449d736241b180687a69f51c4d9555a155c/results/triples.csv"
+          >Triplets ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
